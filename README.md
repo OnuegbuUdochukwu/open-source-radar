@@ -6,10 +6,10 @@
 
 ## Stats
 
-- **Total Ideas:** 2682
-- **Approved:** 2014
+- **Total Ideas:** 2680
+- **Approved:** 2021
 - **Categories:** 23
-- **Last Updated:** 2027-01-01 14:22:43.544979
+- **Last Updated:** 2027-01-02 12:56:08.058047
 
 ## Table of Contents
 
@@ -38,7 +38,178 @@
 - [Beginner Friendly](#beginner-friendly)
 - [Other](#other)
 
-## AI/ML
+## Web Applications
+
+### blixvip/NullMotion
+**Source:** Github | **Difficulty:** Advanced
+**Tech Stack:** HTML, after-effects-alternative, ai-video, animation, breakdown
+
+Play a finished motion-graphics ad in sync with the rough drafts it grew from, and export the breakdown as MP4.
+
+[Original Repository](https://github.com/blixvip/NullMotion) | [Source: Github](https://github.com/blixvip/NullMotion)
+
+### bilawalsidhu/gods-eye-view
+**Source:** Github | **Difficulty:** Intermediate
+**Tech Stack:** JavaScript, 3d-globe, cesium, flight-tracking, geospatial
+
+God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai
+
+[Original Repository](https://github.com/bilawalsidhu/gods-eye-view) | [Source: Github](https://github.com/bilawalsidhu/gods-eye-view)
+
+### nexu-io/open-design
+**Source:** Github | **Difficulty:** Intermediate
+**Tech Stack:** TypeScript, agent-skills, ai-design, byok, claude-code-for-design
+
+The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.
+
+[Original Repository](https://github.com/nexu-io/open-design) | [Source: Github](https://github.com/nexu-io/open-design)
+
+### koala73/worldmonitor
+**Source:** Github | **Difficulty:** Advanced
+**Tech Stack:** TypeScript, agent, ai, dashboard, gemini-cli-extension
+
+Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
+
+[Original Repository](https://github.com/koala73/worldmonitor) | [Source: Github](https://github.com/koala73/worldmonitor)
+
+### farion1231/cc-switch
+**Source:** Github | **Difficulty:** Intermediate
+**Tech Stack:** Rust, ai-tools, claude-code, codex, deepseek-harness
+
+A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io
+
+[Original Repository](https://github.com/farion1231/cc-switch) | [Source: Github](https://github.com/farion1231/cc-switch)
+
+### google-gemini/gemini-cli
+**Source:** Github | **Difficulty:** Intermediate
+**Tech Stack:** TypeScript, ai, ai-agents, cli, gemini
+
+An open-source AI agent that brings the power of Gemini directly into your terminal.
+
+[Original Repository](https://github.com/google-gemini/gemini-cli) | [Source: Github](https://github.com/google-gemini/gemini-cli)
+
+### EkiZR/Portofolio_V5
+**Source:** Github | **Difficulty:** Intermediate
+**Tech Stack:** JavaScript, dashboard, portofolio, portofolio-website, reactjs
+
+Personal portfolio built with React + Supabase, featuring an admin dashboard for managing projects, certificates, and comments.
+
+[Original Repository](https://github.com/EkiZR/Portofolio_V5) | [Source: Github](https://github.com/EkiZR/Portofolio_V5)
+
+### DavidHDev/react-bits
+**Source:** Github | **Difficulty:** Intermediate
+**Tech Stack:** JavaScript, 3d, animations, component-library, components
+
+The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.
+
+[Original Repository](https://github.com/DavidHDev/react-bits) | [Source: Github](https://github.com/DavidHDev/react-bits)
+
+### CherryHQ/cherry-studio
+**Source:** Github | **Difficulty:** Advanced
+**Tech Stack:** TypeScript, agent-skills, agent-workspace, ai-assistant, ai-automation
+
+Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.
+
+[Original Repository](https://github.com/CherryHQ/cherry-studio) | [Source: Github](https://github.com/CherryHQ/cherry-studio)
+
+### bluewave-labs/Checkmate
+**Source:** Github | **Difficulty:** Advanced
+**Tech Stack:** TypeScript, good-first-contribution, good-first-issue, good-first-project, hacktoberfest
+
+Checkmate is an open-source, self-hosted tool designed to track and monitor server hardware, uptime, response times, and incidents in real-time with beautiful visualizations. Don't be shy, join here: https://discord.com/invite/NAb6H3UTjK :)
+
+[Original Repository](https://github.com/bluewave-labs/Checkmate) | [Source: Github](https://github.com/bluewave-labs/Checkmate)
+
+### devoxx/DevoxxGenieIDEAPlugin
+**Source:** Github | **Difficulty:** Advanced
+**Tech Stack:** Java, anthropic, azure-ai, chatgpt, chatgpt-api
+
+DevoxxGenie is an agentic plugin for IntelliJ IDEA that uses local LLM's (Ollama, LMStudio, GPT4All, Jan and Llama.cpp) and Cloud based LLMs to help review, test, explain your project code. Latest version now also supports Spec Driven Development with CLI Runners.
+
+[Original Repository](https://github.com/devoxx/DevoxxGenieIDEAPlugin) | [Source: Github](https://github.com/devoxx/DevoxxGenieIDEAPlugin)
+
+### HeyPuter/puter
+**Source:** Github | **Difficulty:** Advanced
+**Tech Stack:** TypeScript, cloud, cloud-os, cloud-storage, desktop
+
+🌐 The Internet Computer! Free, Open-Source, and Self-Hostable.
+
+[Original Repository](https://github.com/HeyPuter/puter) | [Source: Github](https://github.com/HeyPuter/puter)
+
+### QuantumNous/new-api
+**Source:** Github | **Difficulty:** Advanced
+**Tech Stack:** Go, ai-gateway, api-management, claude, deepseek
+
+Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.
+
+[Original Repository](https://github.com/QuantumNous/new-api) | [Source: Github](https://github.com/QuantumNous/new-api)
+
+### loco-rs/loco
+**Source:** Github | **Difficulty:** Intermediate
+**Tech Stack:** Rust, api, axum, rust, rust-lang
+
+🚂 🦀 The one-person framework for Rust for side-projects and startups
+
+[Original Repository](https://github.com/loco-rs/loco) | [Source: Github](https://github.com/loco-rs/loco)
+
+### codebucks27/Next.js-Developer-Portfolio-Starter-Code
+**Source:** Github | **Difficulty:** Beginner
+**Tech Stack:** CSS, framer-motion, framermotion, next-js, nextjs
+
+⭐Build a stunning portfolio website with Next.js, Tailwind CSS and Framer-motion. If you want to learn to create this you can follow the tutorial link given in the Read me file.
+
+[Original Repository](https://github.com/codebucks27/Next.js-Developer-Portfolio-Starter-Code) | [Source: Github](https://github.com/codebucks27/Next.js-Developer-Portfolio-Starter-Code)
+
+### mudler/LocalAI
+**Source:** Github | **Difficulty:** Advanced
+**Tech Stack:** Go, agents, ai, api, audio-generation
+
+LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.
+
+[Original Repository](https://github.com/mudler/LocalAI) | [Source: Github](https://github.com/mudler/LocalAI)
+
+### adrianhajdin/project_3D_developer_portfolio
+**Source:** Github | **Difficulty:** Intermediate
+**Tech Stack:** JavaScript, 3d, reactjs, threejs
+
+The most impressive websites in the world use 3D graphics and animations to bring their content to life. Learn how to build your own ThreeJS 3D Developer Portfolio today!
+
+[Original Repository](https://github.com/adrianhajdin/project_3D_developer_portfolio) | [Source: Github](https://github.com/adrianhajdin/project_3D_developer_portfolio)
+
+### LibreChat-AI/LibreChat
+**Source:** Github | **Difficulty:** Advanced
+**Tech Stack:** TypeScript, agentic-ai, ai, ai-agents, anthropic
+
+The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secur...
+
+[Original Repository](https://github.com/LibreChat-AI/LibreChat) | [Source: Github](https://github.com/LibreChat-AI/LibreChat)
+
+### revertinc/revert
+**Source:** Github | **Difficulty:** Beginner
+**Tech Stack:** TypeScript, access-token, api, crms, good-first-issue
+
+Revert makes it incredibly easy to build integrations with any third party API
+
+[Original Repository](https://github.com/revertinc/revert) | [Source: Github](https://github.com/revertinc/revert)
+
+### digoarthur/github-automated-repos
+**Source:** Github | **Difficulty:** Intermediate
+**Tech Stack:** TypeScript, attached, developer-portfolio, frontend-developers, github-api
+
+The library, ReactJS, that gives you the power to control your GitHub data, your projects on the portfolio / website, in your own GitHub in one place!
+
+[Original Repository](https://github.com/digoarthur/github-automated-repos) | [Source: Github](https://github.com/digoarthur/github-automated-repos)
+
+
+## Python
+
+### EschatiaLabs/localdive
+**Source:** Github | **Difficulty:** Advanced
+**Tech Stack:** Python, ai-agent, computer-use, desktop-automation, good-first-issue
+
+A fully local, free and open source alternative to OpenAI Skydive. Talk to your computer and it does the task: localdive listens, answers, points and clicks with local models on macOS, Windows and Linux. Install with npm, npx, Homebrew or Scoop.
+
+[Original Repository](https://github.com/EschatiaLabs/localdive) | [Source: Github](https://github.com/EschatiaLabs/localdive)
 
 ### walidboulanouar/freefall
 **Source:** Github | **Difficulty:** Advanced
@@ -56,21 +227,37 @@ A curated collection of REA and AI-assisted reverse engineering cases, projects,
 
 [Original Repository](https://github.com/songshikang0111/awesome-REA-cases) | [Source: Github](https://github.com/songshikang0111/awesome-REA-cases)
 
-### croffasia/itsaplan
+### blixvip/MotionClone
 **Source:** Github | **Difficulty:** Intermediate
-**Tech Stack:** TypeScript, agentic, agile, ai-agents, bug-reporting
+**Tech Stack:** Python, after-effects-alternative, ai-video, animation, claude-code
 
-⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Project management and issue tracking where teams and AI agents work side by side to plan and ship products.
+Rebuild a reference video as an editable HyperFrames project, compare the match against the original, and export an MP4.
 
-[Original Repository](https://github.com/croffasia/itsaplan) | [Source: Github](https://github.com/croffasia/itsaplan)
+[Original Repository](https://github.com/blixvip/MotionClone) | [Source: Github](https://github.com/blixvip/MotionClone)
 
-### nexu-io/open-design
+### gamedev-skills/awesome-gamedev-agent-skills
 **Source:** Github | **Difficulty:** Intermediate
-**Tech Stack:** TypeScript, agent-skills, ai-design, byok, claude-code-for-design
+**Tech Stack:** Python, agent-skills, awesome-list, bevy, claude-code
 
-The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.
+Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game development skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more engines, with a router that picks what your project needs. Game Loop turns a rough idea into a playable game and refines it through playtests.
 
-[Original Repository](https://github.com/nexu-io/open-design) | [Source: Github](https://github.com/nexu-io/open-design)
+[Original Repository](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | [Source: Github](https://github.com/gamedev-skills/awesome-gamedev-agent-skills)
+
+### Mafifrizi/ARES
+**Source:** Github | **Difficulty:** Intermediate
+**Tech Stack:** Python, active-directory, cloud-security, defensive-validation, fastapi
+
+ARES - authorized red-team engagement automation with dashboard, campaign scope, module orchestration, OPSEC controls, encrypted vault, and reporting.
+
+[Original Repository](https://github.com/Mafifrizi/ARES) | [Source: Github](https://github.com/Mafifrizi/ARES)
+
+### skillshield-hq/skillshield
+**Source:** Github | **Difficulty:** Advanced
+**Tech Stack:** Python, agent-skills, ai-safety, ai-security, anthropic
+
+Security scanner for AI agent skills. Flags known prompt-injection, data-exfiltration and malicious-payload patterns before you install
+
+[Original Repository](https://github.com/skillshield-hq/skillshield) | [Source: Github](https://github.com/skillshield-hq/skillshield)
 
 ### debpalash/VoiceStudio
 **Source:** Github | **Difficulty:** Intermediate
@@ -96,22 +283,6 @@ Create and edit videos with AI agents. OpenMontage is an open-source video produ
 
 [Original Repository](https://github.com/OpenMontageInc/OpenMontage) | [Source: Github](https://github.com/OpenMontageInc/OpenMontage)
 
-### heygen-com/hyperframes
-**Source:** Github | **Difficulty:** Intermediate
-**Tech Stack:** TypeScript, agent-skills, ai, ai-agents, ai-video
-
-Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.
-
-[Original Repository](https://github.com/heygen-com/hyperframes) | [Source: Github](https://github.com/heygen-com/hyperframes)
-
-### cheaper-inference/OmniRoute
-**Source:** Github | **Difficulty:** Advanced
-**Tech Stack:** TypeScript, a2a, ai-agents, ai-gateway, anthropic
-
-~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.
-
-[Original Repository](https://github.com/cheaper-inference/OmniRoute) | [Source: Github](https://github.com/cheaper-inference/OmniRoute)
-
 ### jamiepine/voicebox
 **Source:** Github | **Difficulty:** Intermediate
 **Tech Stack:** Python, ai, cuda, mlx, qwen3-tts
@@ -119,14 +290,6 @@ Open-source AI video editor: edit your footage, create and remake any video with
 The open-source AI voice studio. Clone, dictate, create.
 
 [Original Repository](https://github.com/jamiepine/voicebox) | [Source: Github](https://github.com/jamiepine/voicebox)
-
-### koala73/worldmonitor
-**Source:** Github | **Difficulty:** Advanced
-**Tech Stack:** TypeScript, agent, ai, dashboard, gemini-cli-extension
-
-Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
-
-[Original Repository](https://github.com/koala73/worldmonitor) | [Source: Github](https://github.com/koala73/worldmonitor)
 
 ### HKUDS/DeepTutor
 **Source:** Github | **Difficulty:** Beginner
@@ -136,13 +299,13 @@ DeepTutor: Lifelong Personalized Tutoring. Open-Source Home: https://deeptutor.i
 
 [Original Repository](https://github.com/HKUDS/DeepTutor) | [Source: Github](https://github.com/HKUDS/DeepTutor)
 
-### karl-zylinski/karl2d
-**Source:** Github | **Difficulty:** Beginner
-**Tech Stack:** Odin, gamedev, odin, odin-lang, odin-programming-language
+### CarterPerez-dev/Cybersecurity-Projects
+**Source:** Github | **Difficulty:** Advanced
+**Tech Stack:** Go, ai, certification, cloud-engineering, cyber
 
-Odin 2D game library. Beginner friendly and easy to modify. Not maintained, but still useful as a basis for your own project.
+Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇
 
-[Original Repository](https://github.com/karl-zylinski/karl2d) | [Source: Github](https://github.com/karl-zylinski/karl2d)
+[Original Repository](https://github.com/CarterPerez-dev/Cybersecurity-Projects) | [Source: Github](https://github.com/CarterPerez-dev/Cybersecurity-Projects)
 
 ### usestrix/strix
 **Source:** Github | **Difficulty:** Advanced
@@ -152,13 +315,21 @@ Open-source AI penetration testing tool to find and fix your app’s vulnerabili
 
 [Original Repository](https://github.com/usestrix/strix) | [Source: Github](https://github.com/usestrix/strix)
 
-### CherryHQ/cherry-studio
+### bytedance/deer-flow
 **Source:** Github | **Difficulty:** Advanced
-**Tech Stack:** TypeScript, agent-skills, agent-workspace, ai-assistant, ai-automation
+**Tech Stack:** Python, agent, agentic, agentic-framework, agentic-workflow
 
-Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.
+An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.
 
-[Original Repository](https://github.com/CherryHQ/cherry-studio) | [Source: Github](https://github.com/CherryHQ/cherry-studio)
+[Original Repository](https://github.com/bytedance/deer-flow) | [Source: Github](https://github.com/bytedance/deer-flow)
+
+### LeyckerS/moondownloader
+**Source:** Github | **Difficulty:** Intermediate
+**Tech Stack:** Python, aiohttp, asyncio, bulk-downloader, chrome-devtools-protocol
+
+Bulk file downloader for datanodes.to and fuckingfast.co — real-Chrome extraction over CDP, pure-HTTP extraction with a Chrome TLS fingerprint, aiohttp streaming, WebView2 GUI and a headless CLI. Windows, Python 3.10+, MIT.
+
+[Original Repository](https://github.com/LeyckerS/moondownloader) | [Source: Github](https://github.com/LeyckerS/moondownloader)
 
 ### unclecode/crawl4ai
 **Source:** Github | **Difficulty:** Advanced
@@ -167,6 +338,14 @@ Open-source AI workspace for multi-model chat and workflow automation. Build AI 
 Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.
 
 [Original Repository](https://github.com/unclecode/crawl4ai) | [Source: Github](https://github.com/unclecode/crawl4ai)
+
+### AntonioTepsich/Convolutional-KANs
+**Source:** Github | **Difficulty:** Advanced
+**Tech Stack:** Jupyter Notebook, cnn, computer-vision, deep-learning
+
+This project extends the idea of the innovative architecture of Kolmogorov-Arnold Networks (KAN) to the Convolutional Layers, changing the classic linear transformation of the convolution to learnable non linear activations in each pixel.
+
+[Original Repository](https://github.com/AntonioTepsich/Convolutional-KANs) | [Source: Github](https://github.com/AntonioTepsich/Convolutional-KANs)
 
 ### Shubhamsaboo/awesome-llm-apps
 **Source:** Github | **Difficulty:** Advanced
@@ -183,256 +362,6 @@ Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for A
 This repository is a curated collection of hands-on data science projects tailored for beginners. Whether you're just starting your journey in data science or looking to strengthen your skills, these projects provide a practical and interactive way to apply your knowledge.
 
 [Original Repository](https://github.com/tkarim45/Beginner-Data-Science-Projects) | [Source: Github](https://github.com/tkarim45/Beginner-Data-Science-Projects)
-
-### nomic-ai/gpt4all
-**Source:** Github | **Difficulty:** Advanced
-**Tech Stack:** C++, ai-chat, llm-inference
-
-GPT4All: Run Local LLMs on Any Device. Open-source and available for commercial use.
-
-[Original Repository](https://github.com/nomic-ai/gpt4all) | [Source: Github](https://github.com/nomic-ai/gpt4all)
-
-### LibreChat-AI/LibreChat
-**Source:** Github | **Difficulty:** Advanced
-**Tech Stack:** TypeScript, agentic-ai, ai, ai-agents, anthropic
-
-The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secur...
-
-[Original Repository](https://github.com/LibreChat-AI/LibreChat) | [Source: Github](https://github.com/LibreChat-AI/LibreChat)
-
-
-## Web Applications
-
-### diafygi/gnu-pricing
-**Source:** Github | **Difficulty:** Intermediate
-**Tech Stack:** CSS
-
-Turn GNU command line tools into SaaS (Stupid Hackathon Project)
-
-[Original Repository](https://github.com/diafygi/gnu-pricing) | [Source: Github](https://github.com/diafygi/gnu-pricing)
-
-### We call upon Congress to protect open source and open-weight A.I.
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-<a href="https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261216004833&#x2F;https:&#x2F;&#x2F;openintelligence.foundation&#x2F;protect-open-models&#x2F;" rel="nofollow">https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261216004833&#x2F;https:&#x2F;&#x2F;openintel...</a>
-
-[Original Post](https://openintelligence.foundation/protect-open-models/) | [Source: Hackernews](https://openintelligence.foundation/protect-open-models/)
-
-### Show HN: I am building a new Python library to read/write PDF files
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-Hi HN!
-This is my pet project, written from scratch because there is so much to discover and learn in the process. The focus is on simplicity and incremental updates.
-Progress is slow because I do not have much spare time to work on this, but I would love to hear some feedback.
-Regards
-
-[Original Post](https://github.com/desgeeko/pdfsyntax) | [Source: Hackernews](https://github.com/desgeeko/pdfsyntax)
-
-### Iosevka is an open-source, sans-serif and slab-serif monospace font
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://typeof.net/Iosevka/) | [Source: Hackernews](https://typeof.net/Iosevka/)
-
-### Show HN: Kage – Shadow any website to a single binary for offline viewing
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://github.com/tamnd/kage) | [Source: Hackernews](https://github.com/tamnd/kage)
-
-### Lit: a library for building fast, lightweight web components
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://lit.dev) | [Source: Hackernews](https://lit.dev)
-
-### Show HN: I've spent nearly 5y on a web app that creates 3D apartments
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://roometron.com) | [Source: Hackernews](https://roometron.com)
-
-### Show HN: I made a website to find best bus seat to avoid the sun while traveling
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://sitinshade.com) | [Source: Hackernews](https://sitinshade.com)
-
-### Shoelace: A library of web components
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://shoelace.style/) | [Source: Hackernews](https://shoelace.style/)
-
-### Developer tools to create spatial experiences for Apple Vision Pro
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://www.apple.com/newsroom/2023/06/developer-tools-to-create-spatial-experiences-for-apple-vision-pro-now-available/) | [Source: Hackernews](https://www.apple.com/newsroom/2023/06/developer-tools-to-create-spatial-experiences-for-apple-vision-pro-now-available/)
-
-### Open-source hospital price transparency
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://www.dolthub.com/blog/2022-12-02-open-source-hospital-price-transparency/) | [Source: Hackernews](https://www.dolthub.com/blog/2022-12-02-open-source-hospital-price-transparency/)
-
-### How to build a personal webpage from scratch
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://rutar.org/writing/how-to-build-a-personal-webpage-from-scratch/) | [Source: Hackernews](https://rutar.org/writing/how-to-build-a-personal-webpage-from-scratch/)
-
-### Show HN: I made a modern web UI for Wikipedia
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://www.modernwiki.app/) | [Source: Hackernews](https://www.modernwiki.app/)
-
-### Show HN: I made a Chrome extension that can automate any website
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://browserflow.app/) | [Source: Hackernews](https://browserflow.app/)
-
-### Web developer tool secrets that shouldn’t be secrets
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://christianheilmann.com/2021/11/01/developer-tools-secrets-that-shouldnt-be-secrets/) | [Source: Hackernews](https://christianheilmann.com/2021/11/01/developer-tools-secrets-that-shouldnt-be-secrets/)
-
-### Google had a plan called “Project NERA” to turn the web into a walled garden
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://twitter.com/fasterthanlime/status/1452053941504684036) | [Source: Hackernews](https://twitter.com/fasterthanlime/status/1452053941504684036)
-
-### Show HN: Web browser to help programmers think clearly
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://bonsaibrowser.com) | [Source: Hackernews](https://bonsaibrowser.com)
-
-### FOSS app removed from the Play Store for linking to the project's website
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://github.com/language-transfer/lt-app/pull/44) | [Source: Hackernews](https://github.com/language-transfer/lt-app/pull/44)
-
-### The British Library puts 1M newspaper pages online for free
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://www.ianvisits.co.uk/blog/2021/08/11/british-library-puts-1-million-newspaper-pages-online-for-free/) | [Source: Hackernews](https://www.ianvisits.co.uk/blog/2021/08/11/british-library-puts-1-million-newspaper-pages-online-for-free/)
-
-### Building a personal website in 2021
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://origami.kosmulski.org/blog/2021-05-16-building-personal-origami-website-2021) | [Source: Hackernews](https://origami.kosmulski.org/blog/2021-05-16-building-personal-origami-website-2021)
-
-
-## Python
-
-### SciPy builds for Python 3.12 on Windows are a minor miracle
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://labs.quansight.org/blog/building-scipy-with-flang) | [Source: Hackernews](https://labs.quansight.org/blog/building-scipy-with-flang)
-
-### Python Standard Library changes in recent years
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://antonz.org/python-stdlib-changes/) | [Source: Hackernews](https://antonz.org/python-stdlib-changes/)
-
-### Official Elasticsearch Python library no longer works with open-source forks
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://github.com/elastic/elasticsearch-py/pull/1623) | [Source: Hackernews](https://github.com/elastic/elasticsearch-py/pull/1623)
-
-### I teach Python on the Raspberry Pi 400 at the public library
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://opensource.com/article/21/6/teach-python-raspberry-pi) | [Source: Hackernews](https://opensource.com/article/21/6/teach-python-raspberry-pi)
-
-### Two malicious Python libraries caught stealing SSH and GPG keys
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://www.zdnet.com/article/two-malicious-python-libraries-removed-from-pypi/) | [Source: Hackernews](https://www.zdnet.com/article/two-malicious-python-libraries-removed-from-pypi/)
-
-### PEP 594 – Removing dead batteries from Python's standard library
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://www.python.org/dev/peps/pep-0594/) | [Source: Hackernews](https://www.python.org/dev/peps/pep-0594/)
-
-### Show HN: B2blaze – A Backblaze B2 library for Python
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://github.com/sibblegp/b2blaze) | [Source: Hackernews](https://github.com/sibblegp/b2blaze)
-
-### Top Python libraries of 2016
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://tryolabs.com/blog/2016/12/20/top-10-python-libraries-of-2016/) | [Source: Hackernews](https://tryolabs.com/blog/2016/12/20/top-10-python-libraries-of-2016/)
-
-### Introduction to Zipline: A Trading Library for Python
-**Source:** Hackernews | **Difficulty:** Beginner
-
-
-
-[Original Post](http://www.quantinsti.com/blog/introduction-zipline-python/) | [Source: Hackernews](http://www.quantinsti.com/blog/introduction-zipline-python/)
-
-### Python 3 Is Winning Library Developer Support
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://blogs.msdn.microsoft.com/pythonengineering/2016/03/08/python-3-is-winning/) | [Source: Hackernews](https://blogs.msdn.microsoft.com/pythonengineering/2016/03/08/python-3-is-winning/)
-
-### Python Tools for Visual Studio
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](http://www.hanselman.com/blog/OneOfMicrosoftsBestKeptSecretsPythonToolsForVisualStudioPTVS.aspx) | [Source: Hackernews](http://www.hanselman.com/blog/OneOfMicrosoftsBestKeptSecretsPythonToolsForVisualStudioPTVS.aspx)
-
-### Python Libraries you should know about
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](http://doda.co/7-python-libraries-you-should-know-about) | [Source: Hackernews](http://doda.co/7-python-libraries-you-should-know-about)
 
 
 ## TypeScript
@@ -466,14 +395,6 @@ Unlock the power of Splunk SIEM for comprehensive log analysis. Collaborate and 
 
 [Original Repository](https://github.com/0xrajneesh/Splunk-Projects-For-Beginners) | [Source: Github](https://github.com/0xrajneesh/Splunk-Projects-For-Beginners)
 
-### techwithtim/5-Python-Projects-For-Beginners
-**Source:** Github | **Difficulty:** Beginner
-**Tech Stack:** Python
-
-
-
-[Original Repository](https://github.com/techwithtim/5-Python-Projects-For-Beginners) | [Source: Github](https://github.com/techwithtim/5-Python-Projects-For-Beginners)
-
 ### MunGell/awesome-for-beginners
 **Source:** Github | **Difficulty:** Beginner
 **Tech Stack:** awesome, awesome-list, beginner-project, beginners-friendly, list
@@ -482,6 +403,13 @@ A list of awesome beginners-friendly projects.
 
 [Original Repository](https://github.com/MunGell/awesome-for-beginners) | [Source: Github](https://github.com/MunGell/awesome-for-beginners)
 
+### 174 new Polymarket accounts bet 18.6x normal before the Iran strike
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+
+
+[Original Post](https://www.petervijeh.com/projects/iran-strike) | [Source: Hackernews](https://www.petervijeh.com/projects/iran-strike)
+
 ### A toy phone sold on Amazon had a hidden program in it to check in and send texts
 **Source:** Hackernews | **Difficulty:** Intermediate
 
@@ -489,12 +417,19 @@ A list of awesome beginners-friendly projects.
 
 [Original Post](https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home) | [Source: Hackernews](https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home)
 
-### Performance Prompts
+### 3D printing: How we print our own server parts
 **Source:** Hackernews | **Difficulty:** Intermediate
 
 
 
-[Original Post](https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html) | [Source: Hackernews](https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html)
+[Original Post](https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/) | [Source: Hackernews](https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/)
+
+### Claude Opus 5.6 silently sabotaged project over its own ethical judgments
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+
+
+[Original Post](https://twitter.com/GeorgeLubaretsi/status/2138044288638337072) | [Source: Hackernews](https://twitter.com/GeorgeLubaretsi/status/2138044288638337072)
 
 ### Making open-source models reliable research assistants for mathematicians
 **Source:** Hackernews | **Difficulty:** Intermediate
@@ -502,6 +437,20 @@ A list of awesome beginners-friendly projects.
 
 
 [Original Post](https://hy.tencent.ai/research/hymath?langVersion=en) | [Source: Hackernews](https://hy.tencent.ai/research/hymath?langVersion=en)
+
+### Windows 11 is collecting data on which coding agents and developer tools you use
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+
+
+[Original Post](https://xusheng.dev/posts/windows-coding-agent-telemetry/) | [Source: Hackernews](https://xusheng.dev/posts/windows-coding-agent-telemetry/)
+
+### The Grid, a factory-scale robot in Massachusetts that builds PCBs on demand
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+
+
+[Original Post](https://www.circuithub.com/post/unveiling-the-grid) | [Source: Hackernews](https://www.circuithub.com/post/unveiling-the-grid)
 
 ### Show HN: SimCity, but with Permits
 **Source:** Hackernews | **Difficulty:** Intermediate
@@ -516,6 +465,13 @@ A list of awesome beginners-friendly projects.
 
 
 [Original Post](https://www.bbc.com/news/articles/c1e1vg0gjl5o) | [Source: Hackernews](https://www.bbc.com/news/articles/c1e1vg0gjl5o)
+
+### Sabotaging projects by overthinking, scope creep, and structural diffing
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+
+
+[Original Post](https://kevinlynagh.com/newsletter/2026_04_overthinking/) | [Source: Hackernews](https://kevinlynagh.com/newsletter/2026_04_overthinking/)
 
 ### US and TotalEnergies reach 'nearly $1B' deal to end offshore wind projects
 **Source:** Hackernews | **Difficulty:** Intermediate
@@ -538,13 +494,6 @@ A list of awesome beginners-friendly projects.
 
 [Original Post](https://qwen.ai/blog?id=qwen3tts-0115) | [Source: Hackernews](https://qwen.ai/blog?id=qwen3tts-0115)
 
-### X-ray: a Python library for finding bad redactions in PDF documents
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://github.com/freelawproject/x-ray) | [Source: Hackernews](https://github.com/freelawproject/x-ray)
-
 ### I took all my projects off the cloud, saving thousands of dollars
 **Source:** Hackernews | **Difficulty:** Intermediate
 
@@ -559,27 +508,6 @@ A list of awesome beginners-friendly projects.
 
 [Original Post](https://anycrap.shop/) | [Source: Hackernews](https://anycrap.shop/)
 
-### D2 (text to diagram tool) now supports ASCII renders
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://d2lang.com/blog/ascii/) | [Source: Hackernews](https://d2lang.com/blog/ascii/)
-
-### Mistral Releases Deep Research, Voice, Projects in Le Chat
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://mistral.ai/news/le-chat-dives-deep) | [Source: Hackernews](https://mistral.ai/news/le-chat-dives-deep)
-
-### New tools for building agents
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://openai.com/index/new-tools-for-building-agents/) | [Source: Hackernews](https://openai.com/index/new-tools-for-building-agents/)
-
 
 ## React
 
@@ -590,19 +518,19 @@ hope you enjoy
 
 [Original Post](https://vorpus.github.io/performativeUI/) | [Source: Hackernews](https://vorpus.github.io/performativeUI/)
 
-### Show HN: Nue – Apps lighter than a React button
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://nuejs.org/blog/large-scale-apps/) | [Source: Hackernews](https://nuejs.org/blog/large-scale-apps/)
-
 ### France to Build Six New Nuclear Reactors
 **Source:** Hackernews | **Difficulty:** Intermediate
 
 
 
 [Original Post](https://www.politico.eu/article/france-to-build-6-new-nuclear-reactors/) | [Source: Hackernews](https://www.politico.eu/article/france-to-build-6-new-nuclear-reactors/)
+
+### Macron says France will build new nuclear energy reactors
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+
+
+[Original Post](https://www.reuters.com/business/energy/macron-says-france-will-build-more-nuclear-energy-reactors-2021-11-09/) | [Source: Hackernews](https://www.reuters.com/business/energy/macron-says-france-will-build-more-nuclear-energy-reactors-2021-11-09/)
 
 ### Utopia, a visual design tool for React, with code as the source of truth
 **Source:** Hackernews | **Difficulty:** Intermediate
@@ -618,12 +546,12 @@ hope you enjoy
 
 [Original Post](https://boringavatars.com/) | [Source: Hackernews](https://boringavatars.com/)
 
-### Building all of our new mobile apps using React Native
+### OpenChakra is an open-source visual editor for React
 **Source:** Hackernews | **Difficulty:** Intermediate
 
 
 
-[Original Post](https://engineering.shopify.com/blogs/engineering/react-native-future-mobile-shopify) | [Source: Hackernews](https://engineering.shopify.com/blogs/engineering/react-native-future-mobile-shopify)
+[Original Post](https://openchakra.app) | [Source: Hackernews](https://openchakra.app)
 
 ### Build Your Own React
 **Source:** Hackernews | **Difficulty:** Intermediate
@@ -632,19 +560,19 @@ hope you enjoy
 
 [Original Post](https://pomb.us/build-your-own-react/) | [Source: Hackernews](https://pomb.us/build-your-own-react/)
 
-### ReactXP – A library for building cross-platform apps
+### Evergreen: a React UI Framework built by Segment
 **Source:** Hackernews | **Difficulty:** Intermediate
 
 
 
-[Original Post](https://microsoft.github.io/reactxp/) | [Source: Hackernews](https://microsoft.github.io/reactxp/)
+[Original Post](https://evergreen.segment.com) | [Source: Hackernews](https://evergreen.segment.com)
 
-### Blueprint – A React UI toolkit for the web
+### Facebook Announces React Fiber, a Rewrite of Its React Framework
 **Source:** Hackernews | **Difficulty:** Intermediate
 
 
 
-[Original Post](http://blueprintjs.com/) | [Source: Hackernews](http://blueprintjs.com/)
+[Original Post](https://techcrunch.com/2017/04/18/facebook-announces-react-fiber-a-rewrite-of-its-react-framework/) | [Source: Hackernews](https://techcrunch.com/2017/04/18/facebook-announces-react-fiber-a-rewrite-of-its-react-framework/)
 
 ### New React Developer Tools
 **Source:** Hackernews | **Difficulty:** Intermediate
@@ -667,23 +595,18 @@ hope you enjoy
 
 [Original Post](https://muut.com/riotjs/) | [Source: Hackernews](https://muut.com/riotjs/)
 
-### Tangle is a JavaScript library for creating reactive documents.
+
+## Next.js
+
+### Blitz.js Now in Beta (Batteries Included Framework Built on Next.js)
 **Source:** Hackernews | **Difficulty:** Intermediate
 
 
 
-[Original Post](http://worrydream.com/Tangle/) | [Source: Hackernews](http://worrydream.com/Tangle/)
+[Original Post](https://blitzjs.com/) | [Source: Hackernews](https://blitzjs.com/)
 
 
 ## Rust
-
-### erkamyaman/sleepytoken
-**Source:** Github | **Difficulty:** Advanced
-**Tech Stack:** Rust, ai, ai-agents, automation, claude-code
-
-Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
-
-[Original Repository](https://github.com/erkamyaman/sleepytoken) | [Source: Github](https://github.com/erkamyaman/sleepytoken)
 
 ### storytold/photocraft
 **Source:** Github | **Difficulty:** Intermediate
@@ -692,62 +615,6 @@ Spends your leftover AI tokens while you sleep, turning the ideas in your notes 
 PhotoCraft: An open-source photo editor written from scratch in pure Rust
 
 [Original Repository](https://github.com/storytold/photocraft) | [Source: Github](https://github.com/storytold/photocraft)
-
-### farion1231/cc-switch
-**Source:** Github | **Difficulty:** Intermediate
-**Tech Stack:** Rust, ai-tools, claude-code, codex, deepseek-harness
-
-A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io
-
-[Original Repository](https://github.com/farion1231/cc-switch) | [Source: Github](https://github.com/farion1231/cc-switch)
-
-### aaif-goose/goose
-**Source:** Github | **Difficulty:** Advanced
-**Tech Stack:** Rust, acp, ai, ai-agents, mcp
-
-an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM
-
-[Original Repository](https://github.com/aaif-goose/goose) | [Source: Github](https://github.com/aaif-goose/goose)
-
-### loco-rs/loco
-**Source:** Github | **Difficulty:** Intermediate
-**Tech Stack:** Rust, api, axum, rust, rust-lang
-
-🚂 🦀 The one-person framework for Rust for side-projects and startups
-
-[Original Repository](https://github.com/loco-rs/loco) | [Source: Github](https://github.com/loco-rs/loco)
-
-### openinterpreter/openinterpreter
-**Source:** Github | **Difficulty:** Intermediate
-**Tech Stack:** Rust, acp, coding-agent, deepseek, kimi
-
-Free, open-source AI agent for your desktop and terminal. An alternative to Claude Cowork and ChatGPT Work that runs open models through OpenRouter, local models, or your own provider.
-
-[Original Repository](https://github.com/openinterpreter/openinterpreter) | [Source: Github](https://github.com/openinterpreter/openinterpreter)
-
-### juspay/hyperswitch
-**Source:** Github | **Difficulty:** Advanced
-**Tech Stack:** Rust, adyen, beginner-friendly, featured, finance
-
-Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observa...
-
-[Original Repository](https://github.com/juspay/hyperswitch) | [Source: Github](https://github.com/juspay/hyperswitch)
-
-### toeverything/AFFiNE
-**Source:** Github | **Difficulty:** Intermediate
-**Tech Stack:** TypeScript, app, crdt, editor, electron
-
-There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. 
-
-[Original Repository](https://github.com/toeverything/AFFiNE) | [Source: Github](https://github.com/toeverything/AFFiNE)
-
-### AlexGalhardo/computer-science-fundamentals
-**Source:** Github | **Difficulty:** Beginner
-**Tech Stack:** TypeScript, computer-science, cpp, docker, elixir
-
-Learning Computer Science Fundamentals With Theory Quiz Questions and Practical Mini Projects. One Step At Time :turtle:
-
-[Original Repository](https://github.com/AlexGalhardo/computer-science-fundamentals) | [Source: Github](https://github.com/AlexGalhardo/computer-science-fundamentals)
 
 ### bevyengine/bevy
 **Source:** Github | **Difficulty:** Advanced
@@ -765,53 +632,6 @@ A simple, fast and interruptable download accelerator, written in Rust
 
 [Original Repository](https://github.com/derniercri/snatch) | [Source: Github](https://github.com/derniercri/snatch)
 
-### wasmerio/Python-Scripts
-**Source:** Github | **Difficulty:** Beginner
-**Tech Stack:** Python, blackhatpython, coding, good-first-issue, hacktoberfest
-
-A curated list of python scripts for automating your tasks
-
-[Original Repository](https://github.com/wasmerio/Python-Scripts) | [Source: Github](https://github.com/wasmerio/Python-Scripts)
-
-### rtk-ai/rtk
-**Source:** Github | **Difficulty:** Advanced
-**Tech Stack:** Rust, agentic-coding, ai-coding, anthropic, claude-code
-
-CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies
-
-[Original Repository](https://github.com/rtk-ai/rtk) | [Source: Github](https://github.com/rtk-ai/rtk)
-
-### janhq/jan
-**Source:** Github | **Difficulty:** Advanced
-**Tech Stack:** Rust, chatgpt, gpt, llamacpp, llm
-
-Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.
-
-[Original Repository](https://github.com/janhq/jan) | [Source: Github](https://github.com/janhq/jan)
-
-### Tell HN: Opus 5.5 is aggressively checking licenses
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA.<p>I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md...
-
-[Original Post](https://news.ycombinator.com/item?id=51139671) | [Source: Hackernews](https://news.ycombinator.com/item?id=51139671)
-
-### Show HN: Make cursed fonts like Times New Bastard
-**Source:** Hackernews | **Difficulty:** Intermediate
-**Tech Stack:** Python
-
-A joke tool that abuses OpenType&#x27;s ligature feature to mix fonts. It works pretty fast on client-side by loading Python in WASM.
-
-[Original Post](https://bastardica.mitpit.com) | [Source: Hackernews](https://bastardica.mitpit.com)
-
-### Malicious Rust crate Arrayref runs a build-time payload
-**Source:** Hackernews | **Difficulty:** Intermediate
-**Tech Stack:** rust
-
-<a href="https:&#x2F;&#x2F;blog.rust-lang.org&#x2F;2026&#x2F;08&#x2F;20&#x2F;supply-chain-attack-on-arrayref&#x2F;" rel="nofollow">https:&#x2F;&#x2F;blog.rust-lang.org&#x2F;2026&#x2F;08&#x2F;20&#x2F;supply-chain-attack-on...</a><p><a href="https:&#x2F;&#x2F;github.com&#x2F;rustsec&#x2F;advisory-db&#...
-
-[Original Post](https://safedep.io/arrayref-proc-macro1-rust-build-time-malware/) | [Source: Hackernews](https://safedep.io/arrayref-proc-macro1-rust-build-time-malware/)
-
 ### Leanstral: Open-source agent for trustworthy coding and formal proof engineering
 **Source:** Hackernews | **Difficulty:** Intermediate
 
@@ -819,49 +639,140 @@ Lean 4 paper (2021): <a href="https:&#x2F;&#x2F;dl.acm.org&#x2F;doi&#x2F;10.1007
 
 [Original Post](https://mistral.ai/news/leanstral) | [Source: Hackernews](https://mistral.ai/news/leanstral)
 
-### Show HN: 22 GB of Hacker News in SQLite
+### anomalyco/opencode
+**Source:** Github | **Difficulty:** Intermediate
+**Tech Stack:** Rust
+
+The open source coding agent.
+
+[Original Repository](https://github.com/anomalyco/opencode) | [Source: Github](https://github.com/anomalyco/opencode)
+
+### Show HN: Trading cards made with e-ink displays
 **Source:** Hackernews | **Difficulty:** Intermediate
-**Tech Stack:** Go, sqlite
+**Tech Stack:** Rust
 
-Community, All the HN belong to you. This is an archive of hacker news that fits in your browser. When I made HN Made of Primes I realized I could probably do this offline sqlite&#x2F;wasm thing with the whole GBs of archive. The whole dataset. So I tried it, and this is it. Have Hacker News on your...
+I made a thing!<p>In 2014, I was holding a stack of iPhones and thought to myself:<p><pre><code>    &quot;Hey, if I had each phone display a playing card, I could click a button and they&#x27;d shuffle themselves&quot;
+</code></pre>
+I pared that idea all the way down to this: trading cards made of e...
 
-[Original Post](https://hackerbook.dosaygo.com) | [Source: Hackernews](https://hackerbook.dosaygo.com)
+[Original Post](https://www.wyldcard.io/blog/introducing-wyldcard) | [Source: Hackernews](https://www.wyldcard.io/blog/introducing-wyldcard)
 
-### Launch HN: Better Auth (YC P25) – Authentication Framework for TypeScript
+### Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs
 **Source:** Hackernews | **Difficulty:** Advanced
-**Tech Stack:** TypeScript
 
-Hi HN! We’re Bereket and KinfeMichael of Better Auth (<a href="https:&#x2F;&#x2F;www.better-auth.com&#x2F;">https:&#x2F;&#x2F;www.better-auth.com&#x2F;</a>), a comprehensive authentication framework for TypeScript that lets you implement
-everything from simple auth flows to enterprise-grade systems ...
 
-[Original Post](https://news.ycombinator.com/item?id=44030492) | [Source: Hackernews](https://news.ycombinator.com/item?id=44030492)
+
+[Original Post](https://github.com/QuixiAI/nvdriver) | [Source: Hackernews](https://github.com/QuixiAI/nvdriver)
+
+### Netbird – Open Source Zero Trust Networking
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+
+
+[Original Post](https://netbird.io/) | [Source: Hackernews](https://netbird.io/)
+
+### Embassy: Modern embedded framework, using Rust and async
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+
+
+[Original Post](https://github.com/embassy-rs/embassy) | [Source: Hackernews](https://github.com/embassy-rs/embassy)
+
+### Why young parents should focus on building trust with their kids
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+
+
+[Original Post](https://desunit.com/blog/marshmallow-test-and-parenting/) | [Source: Hackernews](https://desunit.com/blog/marshmallow-test-and-parenting/)
+
+### Hydro: Distributed Programming Framework for Rust
+**Source:** Hackernews | **Difficulty:** Advanced
+
+
+
+[Original Post](https://hydro.run/docs/hydro/) | [Source: Hackernews](https://hydro.run/docs/hydro/)
+
+### Jiff: Datetime library for Rust
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+
+
+[Original Post](https://github.com/BurntSushi/jiff) | [Source: Hackernews](https://github.com/BurntSushi/jiff)
+
+### Tech Debt: My Rust Library Is Now a CDO
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+
+
+[Original Post](https://lucumr.pocoo.org/2024/3/26/rust-cdo/) | [Source: Hackernews](https://lucumr.pocoo.org/2024/3/26/rust-cdo/)
+
+### Emerging Rust GUI libraries in a WASM world
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+
+
+[Original Post](https://monadical.com/posts/shades-of-rust-gui-library-list.html) | [Source: Hackernews](https://monadical.com/posts/shades-of-rust-gui-library-list.html)
+
+### Nannou – An open-source creative-coding framework for Rust
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+
+
+[Original Post](https://nannou.cc/) | [Source: Hackernews](https://nannou.cc/)
+
+### Rust went from side project to world’s fastest growing language
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+
+
+[Original Post](https://www.technologyreview.com/2023/02/14/1067869/rust-worlds-fastest-growing-programming-language/) | [Source: Hackernews](https://www.technologyreview.com/2023/02/14/1067869/rust-worlds-fastest-growing-programming-language/)
+
+### A byte string library for Rust
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+
+
+[Original Post](https://blog.burntsushi.net/bstr/) | [Source: Hackernews](https://blog.burntsushi.net/bstr/)
+
+### The Serde Rust Framework
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+
+
+[Original Post](https://serde.rs/) | [Source: Hackernews](https://serde.rs/)
+
+### Iced: A cross-platform GUI library for Rust, inspired by Elm
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+
+
+[Original Post](https://github.com/hecrj/iced/) | [Source: Hackernews](https://github.com/hecrj/iced/)
+
+### Async-std: an async port of the Rust standard library
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+
+
+[Original Post](https://async.rs/blog/announcing-async-std/#) | [Source: Hackernews](https://async.rs/blog/announcing-async-std/#)
 
 
 ## Go
 
-### blixvip/MotionClone
+### jo-duchan/tapflow
 **Source:** Github | **Difficulty:** Intermediate
-**Tech Stack:** Python, after-effects-alternative, ai-video, animation, claude-code
+**Tech Stack:** TypeScript, android, android-emulator, app-testing, appetize-alternative
 
-Rebuild a reference video as an editable HyperFrames project, compare the match against the original, and export an MP4.
+Open-source, self-hosted iOS and Android app testing for the whole team, on your own Macs. Manual testing in the browser, AI agent testing through MCP, and automated regression testing in CI.
 
-[Original Repository](https://github.com/blixvip/MotionClone) | [Source: Github](https://github.com/blixvip/MotionClone)
+[Original Repository](https://github.com/jo-duchan/tapflow) | [Source: Github](https://github.com/jo-duchan/tapflow)
 
-### Mafifrizi/ARES
+### career-ops-hq/career-ops
 **Source:** Github | **Difficulty:** Intermediate
-**Tech Stack:** Python, active-directory, cloud-security, defensive-validation, fastapi
+**Tech Stack:** JavaScript, agent-skills, ai-agent, ai-job-search, ats
 
-ARES - authorized red-team engagement automation with dashboard, campaign scope, module orchestration, OPSEC controls, encrypted vault, and reporting.
+Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs local...
 
-[Original Repository](https://github.com/Mafifrizi/ARES) | [Source: Github](https://github.com/Mafifrizi/ARES)
-
-### skillshield-hq/skillshield
-**Source:** Github | **Difficulty:** Advanced
-**Tech Stack:** Python, agent-skills, ai-safety, ai-security, anthropic
-
-Security scanner for AI agent skills. Flags known prompt-injection, data-exfiltration and malicious-payload patterns before you install
-
-[Original Repository](https://github.com/skillshield-hq/skillshield) | [Source: Github](https://github.com/skillshield-hq/skillshield)
+[Original Repository](https://github.com/career-ops-hq/career-ops) | [Source: Github](https://github.com/career-ops-hq/career-ops)
 
 ### paperclipai/paperclip
 **Source:** Github | **Difficulty:** Advanced
@@ -871,69 +782,45 @@ The open-source app everyone uses to manage agents at work
 
 [Original Repository](https://github.com/paperclipai/paperclip) | [Source: Github](https://github.com/paperclipai/paperclip)
 
-### libredb/libredb-studio
+### lingdojo/kana-dojo
+**Source:** Github | **Difficulty:** Beginner
+**Tech Stack:** TypeScript, beginner, beginner-friendly, contribute, contribution
+
+Aesthetic, minimalist platform for learning Japanese inspired by Duolingo and Monkeytype, built with Next.js and sponsored by Vercel. Beginner-friendly with plenty of good first issues - all contributions are welcome!
+
+[Original Repository](https://github.com/lingdojo/kana-dojo) | [Source: Github](https://github.com/lingdojo/kana-dojo)
+
+### aaif-goose/goose
 **Source:** Github | **Difficulty:** Advanced
-**Tech Stack:** TypeScript, cassandra, clickhouse, couchbase, druid
+**Tech Stack:** Rust, acp, ai, ai-agents, mcp
 
-One browser tab for PostgreSQL, MySQL, Oracle, SQL Server, MongoDB, Redis, SQLite, Couchbase, ClickHouse, Druid, DuckDB, Turso and more. An open-source SQL IDE with SSO, audit trail and AI-assisted queries MIT licensed, with nothing held back behind an enterprise wall.
+an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM
 
-[Original Repository](https://github.com/libredb/libredb-studio) | [Source: Github](https://github.com/libredb/libredb-studio)
+[Original Repository](https://github.com/aaif-goose/goose) | [Source: Github](https://github.com/aaif-goose/goose)
 
-### CarterPerez-dev/Cybersecurity-Projects
-**Source:** Github | **Difficulty:** Advanced
-**Tech Stack:** Go, ai, certification, cloud-engineering, cyber
-
-Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇
-
-[Original Repository](https://github.com/CarterPerez-dev/Cybersecurity-Projects) | [Source: Github](https://github.com/CarterPerez-dev/Cybersecurity-Projects)
-
-### google-gemini/gemini-cli
+### deepakkumar55/ULTIMATE-JAVASCRIPT-PROJECT
 **Source:** Github | **Difficulty:** Intermediate
-**Tech Stack:** TypeScript, ai, ai-agents, cli, gemini
+**Tech Stack:** JavaScript, collaborate, communityexchange, css, expressjs
 
-An open-source AI agent that brings the power of Gemini directly into your terminal.
+A comprehensive list of 500 JavaScript project ideas for developers of all skill levels. Open-source and community-driven.
 
-[Original Repository](https://github.com/google-gemini/gemini-cli) | [Source: Github](https://github.com/google-gemini/gemini-cli)
+[Original Repository](https://github.com/deepakkumar55/ULTIMATE-JAVASCRIPT-PROJECT) | [Source: Github](https://github.com/deepakkumar55/ULTIMATE-JAVASCRIPT-PROJECT)
 
-### AntonioTepsich/Convolutional-KANs
-**Source:** Github | **Difficulty:** Advanced
-**Tech Stack:** Jupyter Notebook, cnn, computer-vision, deep-learning
+### ianshulx/React-projects-for-beginners
+**Source:** Github | **Difficulty:** Beginner
+**Tech Stack:** JavaScript, beginner, beginner-friendly, beginner-project, contribution
 
-This project extends the idea of the innovative architecture of Kolmogorov-Arnold Networks (KAN) to the Convolutional Layers, changing the classic linear transformation of the convolution to learnable non linear activations in each pixel.
+Are you a beginner eager to enhance your React JS skills? Look no further! This repository is the perfect platform for you to dive into the world of React development and contribute to open source during Hacktoberfest. @Hacktoberfest @ReactJS
 
-[Original Repository](https://github.com/AntonioTepsich/Convolutional-KANs) | [Source: Github](https://github.com/AntonioTepsich/Convolutional-KANs)
+[Original Repository](https://github.com/ianshulx/React-projects-for-beginners) | [Source: Github](https://github.com/ianshulx/React-projects-for-beginners)
 
-### bluewave-labs/Checkmate
-**Source:** Github | **Difficulty:** Advanced
-**Tech Stack:** TypeScript, good-first-contribution, good-first-issue, good-first-project, hacktoberfest
+### shyamtawli/devFind
+**Source:** Github | **Difficulty:** Beginner
+**Tech Stack:** JavaScript, add-data, beginner, css, good-first-issue
 
-Checkmate is an open-source, self-hosted tool designed to track and monitor server hardware, uptime, response times, and incidents in real-time with beautiful visualizations. Don't be shy, join here: https://discord.com/invite/NAb6H3UTjK :)
+devFind is an open source project that aims to create a platform for developers to showcase their skills and connect with potential collaborators, all in a user-friendly and searchable format.
 
-[Original Repository](https://github.com/bluewave-labs/Checkmate) | [Source: Github](https://github.com/bluewave-labs/Checkmate)
-
-### QuantumNous/new-api
-**Source:** Github | **Difficulty:** Advanced
-**Tech Stack:** Go, ai-gateway, api-management, claude, deepseek
-
-Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.
-
-[Original Repository](https://github.com/QuantumNous/new-api) | [Source: Github](https://github.com/QuantumNous/new-api)
-
-### traceloop/openllmetry
-**Source:** Github | **Difficulty:** Advanced
-**Tech Stack:** Python, artifical-intelligence, datascience, generative-ai, good-first-issue
-
-Open-source observability for your GenAI or LLM application, based on OpenTelemetry
-
-[Original Repository](https://github.com/traceloop/openllmetry) | [Source: Github](https://github.com/traceloop/openllmetry)
-
-### mudler/LocalAI
-**Source:** Github | **Difficulty:** Advanced
-**Tech Stack:** Go, agents, ai, api, audio-generation
-
-LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.
-
-[Original Repository](https://github.com/mudler/LocalAI) | [Source: Github](https://github.com/mudler/LocalAI)
+[Original Repository](https://github.com/shyamtawli/devFind) | [Source: Github](https://github.com/shyamtawli/devFind)
 
 ### AlibabaResearch/AdvancedLiterateMachinery
 **Source:** Github | **Difficulty:** Advanced
@@ -943,13 +830,61 @@ A collection of original, innovative ideas and algorithms towards Advanced Liter
 
 [Original Repository](https://github.com/AlibabaResearch/AdvancedLiterateMachinery) | [Source: Github](https://github.com/AlibabaResearch/AdvancedLiterateMachinery)
 
-### paperless-ngx/paperless-ngx
+### adrianhajdin/project_professional_portfolio
+**Source:** Github | **Difficulty:** Beginner
+**Tech Stack:** JavaScript, framer-motion, reactjs, sanity-io, React
+
+This is a code repository for the corresponding YouTube video. In this tutorial we are going to build and deploy a real time chat application. Covered topics: React.js, SCSS, Framer Motion, Sanity
+
+[Original Repository](https://github.com/adrianhajdin/project_professional_portfolio) | [Source: Github](https://github.com/adrianhajdin/project_professional_portfolio)
+
+### SigNoz/signoz
 **Source:** Github | **Difficulty:** Advanced
-**Tech Stack:** Python, ai, angular, archiving, django
+**Tech Stack:** TypeScript, ai-observability, apm, application-monitoring, distributed-tracing
 
-A community-supported open-source document management system: scan, index and archive all your documents
+SigNoz is an open-source, OpenTelemetry-native observability platform for your team and their AI agents. Get logs, metrics, and traces in one tool with features like APM, distributed tracing, log management, infra monitoring, etc. Combined with SigNoz MCP and a native AI teammate (in SigNoz Cloud) i...
 
-[Original Repository](https://github.com/paperless-ngx/paperless-ngx) | [Source: Github](https://github.com/paperless-ngx/paperless-ngx)
+[Original Repository](https://github.com/SigNoz/signoz) | [Source: Github](https://github.com/SigNoz/signoz)
+
+### thinkswell/javascript-mini-projects
+**Source:** Github | **Difficulty:** Beginner
+**Tech Stack:** JavaScript, awesome, beginner, beginner-friendly, beginners-friendly
+
+Awesome Collection of amazing javascript mini-projects.
+
+[Original Repository](https://github.com/thinkswell/javascript-mini-projects) | [Source: Github](https://github.com/thinkswell/javascript-mini-projects)
+
+### OpenSourceTogether/Hacktoberfest-2020
+**Source:** Github | **Difficulty:** Beginner
+**Tech Stack:** JavaScript, awesome, beginner, beginner-friendly, digitalocean
+
+:octocat: Welcome to Open-source! Simply add your details to contributors | Repo for Hacktoberfest 2020 ✅
+
+[Original Repository](https://github.com/OpenSourceTogether/Hacktoberfest-2020) | [Source: Github](https://github.com/OpenSourceTogether/Hacktoberfest-2020)
+
+### miroiu/nodify
+**Source:** Github | **Difficulty:** Intermediate
+**Tech Stack:** C#, calculator, controls, editor, flow-based-programming
+
+Highly performant and modular controls for node-based editors designed for data-binding and MVVM.
+
+[Original Repository](https://github.com/miroiu/nodify) | [Source: Github](https://github.com/miroiu/nodify)
+
+### bridgecrewio/terragoat
+**Source:** Github | **Difficulty:** Advanced
+**Tech Stack:** HCL, aws-security, azure-security, cloud-security, devsecops
+
+TerraGoat is Bridgecrew's "Vulnerable by Design" Terraform repository. TerraGoat is a learning and training project that demonstrates how common configuration errors can find their way into production cloud environments.
+
+[Original Repository](https://github.com/bridgecrewio/terragoat) | [Source: Github](https://github.com/bridgecrewio/terragoat)
+
+### updatecli/updatecli
+**Source:** Github | **Difficulty:** Intermediate
+**Tech Stack:** Go, continuous-updates, dependency-manager, devops, gitops
+
+Updatecli is an automation engine for keeping the entire software supply chain continuously up to date.
+
+[Original Repository](https://github.com/updatecli/updatecli) | [Source: Github](https://github.com/updatecli/updatecli)
 
 ### fastruby/skunk
 **Source:** Github | **Difficulty:** Intermediate
@@ -959,13 +894,13 @@ A SkunkScore Calculator for Ruby Code -- Find the most complicated code without 
 
 [Original Repository](https://github.com/fastruby/skunk) | [Source: Github](https://github.com/fastruby/skunk)
 
-### files-community/Files
-**Source:** Github | **Difficulty:** Intermediate
-**Tech Stack:** C#, alternatives, csharp, customization, developer-tools
+### knaxus/problem-solving-javascript
+**Source:** Github | **Difficulty:** Beginner
+**Tech Stack:** JavaScript, algorithm, algorithms-and-data-structures, beginner, beginner-code
 
-A modern file manager that helps users organize their files and folders.
+ :fire: Crack you JS interviews ⚡ Collection of most common JS Interview questions with Unit Tests 🚀
 
-[Original Repository](https://github.com/files-community/Files) | [Source: Github](https://github.com/files-community/Files)
+[Original Repository](https://github.com/knaxus/problem-solving-javascript) | [Source: Github](https://github.com/knaxus/problem-solving-javascript)
 
 ### openvinotoolkit/openvino
 **Source:** Github | **Difficulty:** Advanced
@@ -975,40 +910,32 @@ OpenVINO™ is an open source toolkit for optimizing and deploying AI inference
 
 [Original Repository](https://github.com/openvinotoolkit/openvino) | [Source: Github](https://github.com/openvinotoolkit/openvino)
 
-### py-why/EconML
-**Source:** Github | **Difficulty:** Advanced
-**Tech Stack:** Jupyter Notebook, causal-inference, causality, econometrics, economics
+### minecraft-dev/MinecraftDev
+**Source:** Github | **Difficulty:** Intermediate
+**Tech Stack:** Kotlin, architectury, bukkit, bungeecord, fabricmc
 
-ALICE (Automated Learning and Intelligence for Causation and Economics) is a Microsoft Research project aimed at applying Artificial Intelligence concepts to economic decision making. One of its  goals is to build a toolkit that combines state-of-the-art machine learning techniques with econometrics...
+Plugin for IntelliJ IDEA that gives special support for Minecraft modding projects.
 
-[Original Repository](https://github.com/py-why/EconML) | [Source: Github](https://github.com/py-why/EconML)
-
-### krishnakumarsekar/awesome-quantum-machine-learning
-**Source:** Github | **Difficulty:** Beginner
-**Tech Stack:** HTML, ai, ant-colony-optimization, artificial-intelligence, artificial-neural-networks
-
-Here you can get all the Quantum Machine learning Basics, Algorithms ,Study Materials ,Projects and the descriptions of the projects around the web
-
-[Original Repository](https://github.com/krishnakumarsekar/awesome-quantum-machine-learning) | [Source: Github](https://github.com/krishnakumarsekar/awesome-quantum-machine-learning)
-
-### rhiever/Data-Analysis-and-Machine-Learning-Projects
-**Source:** Github | **Difficulty:** Beginner
-**Tech Stack:** Jupyter Notebook, data-analysis, data-science, evolutionary-algorithm, ipython-notebook
-
-Repository of teaching materials, code, and data for my data analysis and machine learning projects.
-
-[Original Repository](https://github.com/rhiever/Data-Analysis-and-Machine-Learning-Projects) | [Source: Github](https://github.com/rhiever/Data-Analysis-and-Machine-Learning-Projects)
+[Original Repository](https://github.com/minecraft-dev/MinecraftDev) | [Source: Github](https://github.com/minecraft-dev/MinecraftDev)
 
 
 ## Developer Tools
 
-### nishant-Tiwari24/company-wise-projects
+### libredb/libredb-studio
+**Source:** Github | **Difficulty:** Advanced
+**Tech Stack:** TypeScript, cassandra, clickhouse, couchbase, druid
+
+One browser tab for PostgreSQL, MySQL, Oracle, SQL Server, MongoDB, Redis, SQLite, Couchbase, ClickHouse, Druid, DuckDB, Turso and more. An open-source SQL IDE with SSO, audit trail and AI-assisted queries MIT licensed, with nothing held back behind an enterprise wall.
+
+[Original Repository](https://github.com/libredb/libredb-studio) | [Source: Github](https://github.com/libredb/libredb-studio)
+
+### adrianhajdin/yc_directory
 **Source:** Github | **Difficulty:** Intermediate
-**Tech Stack:** TypeScript, placements, portfolio, project-ideas, resume
+**Tech Stack:** TypeScript, nextjs, nextjs15, react19, Nextjs
 
-Company-specific project ideas, so your resume stands out for the exact company you're applying to.
+This project showcases the latest features of Next.js 15, including Next.js Form for seamless client-side form submissions, Unstable After for background tasks, Server Component HMR Cache for faster development, and Partial Prerendering for performance optimization.
 
-[Original Repository](https://github.com/nishant-Tiwari24/company-wise-projects) | [Source: Github](https://github.com/nishant-Tiwari24/company-wise-projects)
+[Original Repository](https://github.com/adrianhajdin/yc_directory) | [Source: Github](https://github.com/adrianhajdin/yc_directory)
 
 ### SolarLune/masterplan
 **Source:** Github | **Difficulty:** Beginner
@@ -1018,22 +945,6 @@ MasterPlan is a project management software / visual idea board software. It att
 
 [Original Repository](https://github.com/SolarLune/masterplan) | [Source: Github](https://github.com/SolarLune/masterplan)
 
-### jonkykong/SideMenu
-**Source:** Github | **Difficulty:** Beginner
-**Tech Stack:** Swift, carthage, cocoapods, menu, menus
-
-Simple side/slide menu control for iOS, no code necessary! Lots of customization. Add it to your project in 5 minutes or less.
-
-[Original Repository](https://github.com/jonkykong/SideMenu) | [Source: Github](https://github.com/jonkykong/SideMenu)
-
-### metabase/metabase
-**Source:** Github | **Difficulty:** Beginner
-**Tech Stack:** Clojure, analytics, bi, business-intelligence, businessintelligence
-
-The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:
-
-[Original Repository](https://github.com/metabase/metabase) | [Source: Github](https://github.com/metabase/metabase)
-
 ### obsproject/obs-studio
 **Source:** Github | **Difficulty:** Intermediate
 **Tech Stack:** C, c, c-plus-plus, directshow, facebook-live
@@ -1042,30 +953,6 @@ OBS Studio - Free and open source software for live streaming and screen recordi
 
 [Original Repository](https://github.com/obsproject/obs-studio) | [Source: Github](https://github.com/obsproject/obs-studio)
 
-### Druthulu/ProjectArchitect
-**Source:** Github | **Difficulty:** Intermediate
-**Tech Stack:** Python
-
-Claude Code workflow and idea->roadmap->complete project workflow
-
-[Original Repository](https://github.com/Druthulu/ProjectArchitect) | [Source: Github](https://github.com/Druthulu/ProjectArchitect)
-
-### TheCruZ/EFI_Driver_Access
-**Source:** Github | **Difficulty:** Advanced
-**Tech Stack:** C
-
-Efi Driver Access is a simply project to load a driver during system boot with the idea to give the user kernel access for read/write memory without restrictions
-
-[Original Repository](https://github.com/TheCruZ/EFI_Driver_Access) | [Source: Github](https://github.com/TheCruZ/EFI_Driver_Access)
-
-### jantic/DeOldify
-**Source:** Github | **Difficulty:** Beginner
-**Tech Stack:** Python
-
-A Deep Learning based project for colorizing and restoring old images (and video!)
-
-[Original Repository](https://github.com/jantic/DeOldify) | [Source: Github](https://github.com/jantic/DeOldify)
-
 ### mpeltonen/sbt-idea
 **Source:** Github | **Difficulty:** Beginner
 **Tech Stack:** Scala
@@ -1073,35 +960,6 @@ A Deep Learning based project for colorizing and restoring old images (and video
 A simple-build-tool (sbt) plugin/processor for creating IntelliJ IDEA project files
 
 [Original Repository](https://github.com/mpeltonen/sbt-idea) | [Source: Github](https://github.com/mpeltonen/sbt-idea)
-
-### OpenCut-app/editor
-**Source:** Github | **Difficulty:** Intermediate
-**Tech Stack:** TypeScript, editor, oss, videoeditor
-
-The open-source CapCut alternative
-
-[Original Repository](https://github.com/OpenCut-app/editor) | [Source: Github](https://github.com/OpenCut-app/editor)
-
-### Optimus Gen 3 plays soccer [video]
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-<a href="https:&#x2F;&#x2F;x.com&#x2F;Tesla&#x2F;status&#x2F;2138675713834365309" rel="nofollow">https:&#x2F;&#x2F;x.com&#x2F;Tesla&#x2F;status&#x2F;2138675713834365309</a>
-
-[Original Post](https://www.youtube.com/watch?v=QdqXwaX1sqg) | [Source: Hackernews](https://www.youtube.com/watch?v=QdqXwaX1sqg)
-
-### Tell HN: Everyone is building something and no one is using anything
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-We have a serious supply and demand problem in software right now. There are thousands of amazing non &quot;fire and forget slop&quot; projects being released every single day but no one is actually installing and using any of it.<p>Every person that is part of a niche community or used to be the au...
-
-[Original Post](https://news.ycombinator.com/item?id=51061881) | [Source: Hackernews](https://news.ycombinator.com/item?id=51061881)
-
-### Show HN: My $300 embroidery machine needed a subscription, so I built my own app
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-<a href="https:&#x2F;&#x2F;x.com&#x2F;simpsoka&#x2F;status&#x2F;2115254318161182876" rel="nofollow">https:&#x2F;&#x2F;x.com&#x2F;simpsoka&#x2F;status&#x2F;2115254318161182876</a>
-
-[Original Post](https://github.com/simpsoka/zigzag) | [Source: Hackernews](https://github.com/simpsoka/zigzag)
 
 ### It's hard to justify buying a Framework 12
 **Source:** Hackernews | **Difficulty:** Intermediate
@@ -1125,27 +983,20 @@ My wife was planning to open a micro-bakery. We looked at production management 
 
 [Original Post](https://engineering.fb.com/2025/10/06/developer-tools/openzl-open-source-format-aware-compression-framework/) | [Source: Hackernews](https://engineering.fb.com/2025/10/06/developer-tools/openzl-open-source-format-aware-compression-framework/)
 
+### Show HN: Base, an SQLite database editor for macOS
+**Source:** Hackernews | **Difficulty:** Intermediate
+**Tech Stack:** SQLite
+
+I recently released v3 of Base, my SQLite editor for macOS.<p>The goal of this app is to provide a comfortable native GUI for SQLite, without it turning into a massive IDE-style app.<p>The coolest features are<p>- That it can handle full altering of tables, which is quite finicky to do manually with...
+
+[Original Post](https://menial.co.uk/base/) | [Source: Hackernews](https://menial.co.uk/base/)
+
 ### Void: Open-source Cursor alternative
 **Source:** Hackernews | **Difficulty:** Intermediate
 
 <a href="https:&#x2F;&#x2F;voideditor.com&#x2F;download-beta">https:&#x2F;&#x2F;voideditor.com&#x2F;download-beta</a>
 
 [Original Post](https://github.com/voideditor/void) | [Source: Hackernews](https://github.com/voideditor/void)
-
-### Show HN: Free, in-browser PDF editor
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-Add text, input boxes, pictures, signatures, delete pages, merge PDFs and password protect them. All happening in the browser, 100% free and no sign-up.
-
-[Original Post](https://breezepdf.com) | [Source: Hackernews](https://breezepdf.com)
-
-### Show HN: I am building an open-source Confluence and Notion alternative
-**Source:** Hackernews | **Difficulty:** Advanced
-
-Hello HN,<p>I am building Docmost, an open-source collaborative wiki and documentation software.  
-It is an open-source alternative to Confluence and Notion.<p>I have been working on it for the past 12 months. This is the first public release (beta).<p>The rich-text editor has support for real-time ...
-
-[Original Post](https://github.com/docmost/docmost) | [Source: Hackernews](https://github.com/docmost/docmost)
 
 ### Show HN: I made a free animator. Think Adobe Illustrator but for animation
 **Source:** Hackernews | **Difficulty:** Intermediate
@@ -1154,16 +1005,77 @@ Trangram is a free one-stop platform to create, and share motion graphics and sv
 
 [Original Post](https://www.trangram.com) | [Source: Hackernews](https://www.trangram.com)
 
+### Ask HN: What side projects landed you a job?
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+I&#x27;m curious to see what projects members of this community have worked on that contributed to them getting a job.<p>What&#x27;s the project?<p>How did it help you land a job? Did the project itself get you the job or did it help in the interview process? Was the project work related to the job ...
+
+[Original Post](https://news.ycombinator.com/item?id=38511280) | [Source: Hackernews](https://news.ycombinator.com/item?id=38511280)
+
+### Ask HN: Those with money-making side projects,how did you come up with the idea?
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+As I keep hearing about the tech layoffs, I can&#x27;t help but think about starting a side hustle. But I have no idea how to find the right niche nor project idea. 
+So how did you folks do it?
+
+[Original Post](https://news.ycombinator.com/item?id=33942558) | [Source: Hackernews](https://news.ycombinator.com/item?id=33942558)
+
+### Show HN: I made a simple platform to buy/sell side projects
+**Source:** Hackernews | **Difficulty:** Beginner
+
+Hi Guys,<p>I made a simple platform to buy&#x2F;sell side projects. Current solutions are over complicated so I decided to make things simpler.
+Let me know your what you think about this.<p><a href="https:&#x2F;&#x2F;secondfounder.com" rel="nofollow">https:&#x2F;&#x2F;secondfounder.com</a>
+
+[Original Post](https://news.ycombinator.com/item?id=32117519) | [Source: Hackernews](https://news.ycombinator.com/item?id=32117519)
+
+### Show HN: Warp, a Rust-based terminal
+**Source:** Hackernews | **Difficulty:** Beginner
+**Tech Stack:** Rust
+
+Hi HN community,<p>I’m Zach, founder and CEO of Warp, and am excited to show you Warp, a fast Rust-based terminal that’s easy to use and built for teams. As of today, Warp is in public beta and any Mac user can download it. It works with bash, zsh, and fish.<p>The terminal’s teletype-like interface ...
+
+[Original Post](https://www.warp.dev?ref=showhn) | [Source: Hackernews](https://www.warp.dev?ref=showhn)
+
+### Show HN: hue.tools – open-source toolbox for colors
+**Source:** Hackernews | **Difficulty:** Beginner
+
+hue.tools was created after spending way to much time trying to find the right tools when working with colors.<p>It&#x27;s an attempt to create a simple but useful toolbox for common color related tasks and problems.<p>While it&#x27;s in no way perfect or provides the tools for every use case, it ha...
+
+[Original Post](https://hue.tools) | [Source: Hackernews](https://hue.tools)
+
+### Show HN: After 2.5 years on my side project, it has hit £500/month revenue
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+It&#x27;s been a long slow hog and I almost gave up a few times (more than a few) but when covid hit this year it gave me some time to really focus on my product. There were stupid user journey things that I knew needed fixed. There were some features I knew needed added. And I knew the pricing was ...
+
+[Original Post](https://news.ycombinator.com/item?id=25372464) | [Source: Hackernews](https://news.ycombinator.com/item?id=25372464)
+
+### Ask HN: Which tools have made you a much better programmer?
+**Source:** Hackernews | **Difficulty:** Advanced
+
+Getting better at coding is usually a long, slow process of study and practice. However, sometimes I run into something that&#x27;s easy to understand and, once I&#x27;m using it, feels like I&#x27;ve leveled up.<p>A few personal examples are: 
+* version control - specifically, reading up on git and...
+
+[Original Post](https://news.ycombinator.com/item?id=23468193) | [Source: Hackernews](https://news.ycombinator.com/item?id=23468193)
+
+### Ask HN: Looking for side project ideas
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+Hi HN,
+As I programmer I lack ideas what side project ideas should i try to make skillset strong
+
+[Original Post](https://news.ycombinator.com/item?id=23290536) | [Source: Hackernews](https://news.ycombinator.com/item?id=23290536)
+
+### Docker Hub Hacked – 190k accounts, GitHub tokens revoked, builds disabled
+**Source:** Hackernews | **Difficulty:** Intermediate
+**Tech Stack:** Docker, docker
+
+Received this email a few minutes ago:<p>&quot;On Thursday, April 25th, 2019, we discovered unauthorized access to a single Hub database storing a subset of non-financial user data. Upon discovery, we acted quickly to intervene and secure the site.<p>We want to update you on what we&#x27;ve learned ...
+
+[Original Post](https://news.ycombinator.com/item?id=19763413) | [Source: Hackernews](https://news.ycombinator.com/item?id=19763413)
+
 
 ## CLI Tools
-
-### concord-net/FlClash
-**Source:** Github | **Difficulty:** Beginner
-**Tech Stack:** Dart, clash, clash-meta, flutter, hysteria
-
-A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.
-
-[Original Repository](https://github.com/concord-net/FlClash) | [Source: Github](https://github.com/concord-net/FlClash)
 
 ### massgravel/Microsoft-Activation-Scripts
 **Source:** Github | **Difficulty:** Advanced
@@ -1181,41 +1093,12 @@ The new Windows Terminal and the original Windows console host, all in the same 
 
 [Original Repository](https://github.com/microsoft/terminal) | [Source: Github](https://github.com/microsoft/terminal)
 
-### dkhamsing/open-source-ios-apps
-**Source:** Github | **Difficulty:** Intermediate
-**Tech Stack:** app, apple, apple-tv, apple-vision-pro, awesome
-
-:iphone: Collaborative List of Open-Source iOS Apps
-
-[Original Repository](https://github.com/dkhamsing/open-source-ios-apps) | [Source: Github](https://github.com/dkhamsing/open-source-ios-apps)
-
 ### TUI Studio – visual terminal UI design tool
 **Source:** Hackernews | **Difficulty:** Intermediate
 
 
 
 [Original Post](https://tui.studio/) | [Source: Hackernews](https://tui.studio/)
-
-### WebTUI – A CSS Library That Brings the Beauty of Terminal UIs to the Browser
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://webtui.ironclad.sh) | [Source: Hackernews](https://webtui.ironclad.sh)
-
-### Show HN: A CLI tool I made to self-host any app with two commands on a VPS
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://github.com/MightyMoud/sidekick) | [Source: Hackernews](https://github.com/MightyMoud/sidekick)
-
-### Bruno: Fast and Git-friendly open-source API client (Postman alternative)
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://www.usebruno.com/) | [Source: Hackernews](https://www.usebruno.com/)
 
 ### Spotube: Open-source Spotify-Youtube client
 **Source:** Hackernews | **Difficulty:** Intermediate
@@ -1224,26 +1107,12 @@ The new Windows Terminal and the original Windows console host, all in the same 
 
 [Original Post](https://github.com/KRTirtho/spotube) | [Source: Hackernews](https://github.com/KRTirtho/spotube)
 
-### CLI tools hidden in the Python standard library
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://til.simonwillison.net/python/stdlib-cli-tools) | [Source: Hackernews](https://til.simonwillison.net/python/stdlib-cli-tools)
-
 ### macOS command-line tools you might not know about
 **Source:** Hackernews | **Difficulty:** Intermediate
 
 
 
 [Original Post](https://saurabhs.org/advanced-macos-commands) | [Source: Hackernews](https://saurabhs.org/advanced-macos-commands)
-
-### Codespaces but open-source, client-only, and unopinionated
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://devpod.sh/) | [Source: Hackernews](https://devpod.sh/)
 
 ### NordVPN library and client code open-sourced
 **Source:** Hackernews | **Difficulty:** Intermediate
@@ -1266,12 +1135,12 @@ The new Windows Terminal and the original Windows console host, all in the same 
 
 [Original Post](https://github.com/red-data-tools/YouPlot) | [Source: Hackernews](https://github.com/red-data-tools/YouPlot)
 
-### Rich: A Python library for rich text and formatting in the terminal
+### Things I've learned building a modern TUI framework
 **Source:** Hackernews | **Difficulty:** Intermediate
 
 
 
-[Original Post](https://github.com/Textualize/rich) | [Source: Hackernews](https://github.com/Textualize/rich)
+[Original Post](https://www.textualize.io/blog/posts/7-things-about-terminals) | [Source: Hackernews](https://www.textualize.io/blog/posts/7-things-about-terminals)
 
 ### ShellCheck: A static analysis tool for shell scripts
 **Source:** Hackernews | **Difficulty:** Intermediate
@@ -1287,13 +1156,6 @@ The new Windows Terminal and the original Windows console host, all in the same 
 
 [Original Post](https://github.com/DidierRLopes/GamestonkTerminal) | [Source: Hackernews](https://github.com/DidierRLopes/GamestonkTerminal)
 
-### Building Rich Terminal Dashboards
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://www.willmcgugan.com/blog/tech/post/building-rich-terminal-dashboards/) | [Source: Hackernews](https://www.willmcgugan.com/blog/tech/post/building-rich-terminal-dashboards/)
-
 ### Building a BitTorrent client from the ground up in Go
 **Source:** Hackernews | **Difficulty:** Intermediate
 
@@ -1301,145 +1163,64 @@ The new Windows Terminal and the original Windows console host, all in the same 
 
 [Original Post](https://blog.jse.li/posts/torrent/) | [Source: Hackernews](https://blog.jse.li/posts/torrent/)
 
-
-## APIs
-
-### arifszn/gitprofile
-**Source:** Github | **Difficulty:** Intermediate
-**Tech Stack:** TypeScript, academic, academic-porfolio, academic-website, developer-portfolio
-
-🚀 Create and publish a GitHub-synced portfolio by just providing your GitHub username.
-
-[Original Repository](https://github.com/arifszn/gitprofile) | [Source: Github](https://github.com/arifszn/gitprofile)
-
-### 521xueweihan/HelloGitHub
-**Source:** Github | **Difficulty:** Intermediate
-**Tech Stack:** Python, awesome, github, hellogithub, python
-
-:octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.
-
-[Original Repository](https://github.com/521xueweihan/HelloGitHub) | [Source: Github](https://github.com/521xueweihan/HelloGitHub)
-
-### public-apis/public-apis
-**Source:** Github | **Difficulty:** Intermediate
-**Tech Stack:** Python, api, apis, dataset, development
-
-A collective list of free APIs
-
-[Original Repository](https://github.com/public-apis/public-apis) | [Source: Github](https://github.com/public-apis/public-apis)
-
-### Show HN: Restfox – Open source lightweight alternative to Postman
-**Source:** Hackernews | **Difficulty:** Beginner
-
-Last time I posted this it didn&#x27;t garner much interest. There have been lots of improvements and fixes since the last release.<p>Quick list of features:<p><pre><code>  - Workspaces
-  - Tabs
-  - Nested Folders
-  - Lots of context menus
-  - Response history
-  - Plugins
-  - Runs fully in the brows...
-
-[Original Post](https://restfox.dev) | [Source: Hackernews](https://restfox.dev)
-
-### Ask HN: Tools of the trade, 2013 edition
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-Few years ago, Joshua Schachter started this thread on HN for discussing hosted useful services: https://news.ycombinator.com/item?id=1769910<p>The contribution in thread introduced many interesting SaaS services which can immensely help in deploying services as well as development.<p>It's been thre...
-
-[Original Post](https://news.ycombinator.com/item?id=5235137) | [Source: Hackernews](https://news.ycombinator.com/item?id=5235137)
-
-### Z-library founders arrested in Argentina
+### What: A terminal tool to check what is taking up your bandwidth
 **Source:** Hackernews | **Difficulty:** Intermediate
 
 
 
-[Original Post](https://www.justice.gov/usao-edny/pr/two-russian-nationals-charged-running-massive-e-book-piracy-website) | [Source: Hackernews](https://www.justice.gov/usao-edny/pr/two-russian-nationals-charged-running-massive-e-book-piracy-website)
+[Original Post](https://github.com/imsnif/what) | [Source: Hackernews](https://github.com/imsnif/what)
 
-### Show HN: Motion One – New animation library, built on the Web Animations API
+### Project Vesta – Mitigating climate change with green sand beaches
 **Source:** Hackernews | **Difficulty:** Intermediate
 
 
 
-[Original Post](https://motion.dev/) | [Source: Hackernews](https://motion.dev/)
+[Original Post](https://projectvesta.org/) | [Source: Hackernews](https://projectvesta.org/)
 
-### Mozilla Project Fusion: Tor Integration into Firefox
+### Show HN: A retro video game console I've been working on in my free time
 **Source:** Hackernews | **Difficulty:** Intermediate
 
 
 
-[Original Post](https://trac.torproject.org/projects/tor/wiki/org/meetings/2018Rome/Notes/FusionProject) | [Source: Hackernews](https://trac.torproject.org/projects/tor/wiki/org/meetings/2018Rome/Notes/FusionProject)
+[Original Post](https://internalregister.github.io/2019/03/14/Homebrew-Console.html) | [Source: Hackernews](https://internalregister.github.io/2019/03/14/Homebrew-Console.html)
 
-### Ask HN: What are best tools for web scraping?
+### Show HN: Sublime Merge – A Git client from the makers of Sublime Text
 **Source:** Hackernews | **Difficulty:** Intermediate
 
 
 
-[Original Post](https://news.ycombinator.com/item?id=15694118) | [Source: Hackernews](https://news.ycombinator.com/item?id=15694118)
+[Original Post](https://www.sublimemerge.com) | [Source: Hackernews](https://www.sublimemerge.com)
 
-### Server APIs Project
+### Bash Infinity: Standard library and boilerplate framework for Bash
 **Source:** Hackernews | **Difficulty:** Intermediate
 
 
 
-[Original Post](https://swift.org/server-apis/) | [Source: Hackernews](https://swift.org/server-apis/)
+[Original Post](https://github.com/niieani/bash-oo-framework) | [Source: Hackernews](https://github.com/niieani/bash-oo-framework)
 
-### Xamarin now free in Visual Studio, and Xamarin SDK being open-sourced
+### Show HN: Termtosvg – Record terminal sessions as SVG animations
 **Source:** Hackernews | **Difficulty:** Intermediate
 
 
 
-[Original Post](http://arstechnica.com/information-technology/2016/03/xamarin-now-free-in-visual-studio/) | [Source: Hackernews](http://arstechnica.com/information-technology/2016/03/xamarin-now-free-in-visual-studio/)
+[Original Post](https://github.com/nbedos/termtosvg) | [Source: Hackernews](https://github.com/nbedos/termtosvg)
+
+### Show HN: Musikcube, a terminal-based music player, library, and streaming server
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+
+
+[Original Post](https://musikcube.com) | [Source: Hackernews](https://musikcube.com)
+
+### A curated list of Terminal frameworks, plugins and resources
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+
+
+[Original Post](https://github.com/k4m4/terminals-are-sexy) | [Source: Hackernews](https://github.com/k4m4/terminals-are-sexy)
 
 
 ## DevOps
-
-### makeplane/plane
-**Source:** Github | **Difficulty:** Intermediate
-**Tech Stack:** TypeScript, boards, bug-tracker, django, docker
-
-🔥🔥🔥 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs, and triage.
-
-[Original Repository](https://github.com/makeplane/plane) | [Source: Github](https://github.com/makeplane/plane)
-
-### MichaelCade/90DaysOfDevOps
-**Source:** Github | **Difficulty:** Beginner
-**Tech Stack:** Shell, ansible, backup, containers, devops
-
-This repository started out as a learning in public project for myself and has now become a structured learning map for many in the community. We have 3 years under our belt covering all things DevOps, including Principles, Processes, Tooling and Use Cases surrounding this vast topic. 
-
-[Original Repository](https://github.com/MichaelCade/90DaysOfDevOps) | [Source: Github](https://github.com/MichaelCade/90DaysOfDevOps)
-
-### usememos/memos
-**Source:** Github | **Difficulty:** Intermediate
-**Tech Stack:** Go, docker, foss, go, markdown
-
-Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.
-
-[Original Repository](https://github.com/usememos/memos) | [Source: Github](https://github.com/usememos/memos)
-
-### Abhinav-26/DevOps-Projects
-**Source:** Github | **Difficulty:** Beginner
-**Tech Stack:** CSS, auto-deployment, auto-wesite-deployment, automation, continuous-delivery
-
-The repository contains beginner friendly DevOps projects for automating stuffs using DevOps concepts.
-
-[Original Repository](https://github.com/Abhinav-26/DevOps-Projects) | [Source: Github](https://github.com/Abhinav-26/DevOps-Projects)
-
-### bridgecrewio/terragoat
-**Source:** Github | **Difficulty:** Advanced
-**Tech Stack:** HCL, aws-security, azure-security, cloud-security, devsecops
-
-TerraGoat is Bridgecrew's "Vulnerable by Design" Terraform repository. TerraGoat is a learning and training project that demonstrates how common configuration errors can find their way into production cloud environments.
-
-[Original Repository](https://github.com/bridgecrewio/terragoat) | [Source: Github](https://github.com/bridgecrewio/terragoat)
-
-### updatecli/updatecli
-**Source:** Github | **Difficulty:** Intermediate
-**Tech Stack:** Go, continuous-updates, dependency-manager, devops, gitops
-
-Updatecli is an automation engine for keeping the entire software supply chain continuously up to date.
-
-[Original Repository](https://github.com/updatecli/updatecli) | [Source: Github](https://github.com/updatecli/updatecli)
 
 ### minio/minio
 **Source:** Github | **Difficulty:** Advanced
@@ -1449,69 +1230,6 @@ MinIO is a high-performance, S3 compatible object store, open sourced under GNU 
 
 [Original Repository](https://github.com/minio/minio) | [Source: Github](https://github.com/minio/minio)
 
-### grafana/grafana
-**Source:** Github | **Difficulty:** Intermediate
-**Tech Stack:** Go, alerting, analytics, business-intelligence, dashboard
-
-The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. 
-
-[Original Repository](https://github.com/grafana/grafana) | [Source: Github](https://github.com/grafana/grafana)
-
-### josephmachado/beginner_de_project
-**Source:** Github | **Difficulty:** Beginner
-**Tech Stack:** HTML, airflow, database, docker, emr
-
-Beginner data engineering project - batch edition
-
-[Original Repository](https://github.com/josephmachado/beginner_de_project) | [Source: Github](https://github.com/josephmachado/beginner_de_project)
-
-### Show HN: I spent 3 years reverse-engineering a 40 yo stock market sim from 1986
-**Source:** Hackernews | **Difficulty:** Intermediate
-**Tech Stack:** Jenkins
-
-Hello my name is Ben Ward for the past 3 years I have been remastering the financial game Wall Street Raider created by Michael Jenkins originally on DOS in 1986.<p>It has been a rough journey but I finally see the light at the end of the tunnel. I just recently redid the website and thought maybe t...
-
-[Original Post](https://www.wallstreetraider.com/story.html) | [Source: Hackernews](https://www.wallstreetraider.com/story.html)
-
-### Show HN: Unregistry – “docker push” directly to servers without a registry
-**Source:** Hackernews | **Difficulty:** Intermediate
-**Tech Stack:** Docker, docker
-
-I got tired of the push-to-registry&#x2F;pull-from-registry dance every time I needed to deploy a Docker image.<p>In certain cases, using a full-fledged external (or even local) registry is annoying overhead. And if you think about it, there&#x27;s already a form of registry present on any of your D...
-
-[Original Post](https://github.com/psviderski/unregistry) | [Source: Hackernews](https://github.com/psviderski/unregistry)
-
-### Show HN: Factorio Learning Environment – Agents Build Factories
-**Source:** Hackernews | **Difficulty:** Advanced
-**Tech Stack:** Python, Docker
-
-I&#x27;m Jack, and I&#x27;m excited to share a project that has channeled my Factorio addiction recently: the Factorio Learning Environment (FLE).<p>FLE is an open-source framework for developing and evaluating LLM agents in Factorio. It provides a controlled environment where AI models can attempt ...
-
-[Original Post](https://jackhopkins.github.io/factorio-learning-environment/) | [Source: Hackernews](https://jackhopkins.github.io/factorio-learning-environment/)
-
-### Show HN: I spent 2 years building a personal finance simulator
-**Source:** Hackernews | **Difficulty:** Intermediate
-**Tech Stack:** go, Docker
-
-Hey everyone! After another year of building as a solo dev on nights and weekends, I&#x27;m back with an update on this post: <a href="https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=31083093">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=31083093</a>.<p>TL;DR - ProjectionLab (<a href="htt...
-
-[Original Post](https://projectionlab.com/) | [Source: Hackernews](https://projectionlab.com/)
-
-### Docker Hub Hacked – 190k accounts, GitHub tokens revoked, builds disabled
-**Source:** Hackernews | **Difficulty:** Intermediate
-**Tech Stack:** Docker, docker
-
-Received this email a few minutes ago:<p>&quot;On Thursday, April 25th, 2019, we discovered unauthorized access to a single Hub database storing a subset of non-financial user data. Upon discovery, we acted quickly to intervene and secure the site.<p>We want to update you on what we&#x27;ve learned ...
-
-[Original Post](https://news.ycombinator.com/item?id=19763413) | [Source: Hackernews](https://news.ycombinator.com/item?id=19763413)
-
-### Ask HN: “Write your own” or “Build your own” software projects
-**Source:** Hackernews | **Difficulty:** Advanced
-
-I am looking for writings&#x2F;tutorials&#x2F;videos which describe a specific technology or feature by implementing them, ideally in no more than few thousands lines of code (and not just 10-20 line code snippets). Idea is to teach about underlying technology by a hands-on project, which is not ove...
-
-[Original Post](https://news.ycombinator.com/item?id=16591918) | [Source: Hackernews](https://news.ycombinator.com/item?id=16591918)
-
 ### deepakkumar-platform/DevOps-Learn-By-Doing
 **Source:** Github | **Difficulty:** Beginner
 **Tech Stack:** beginner, beginner-project, cloud, devops, foundation
@@ -1519,21 +1237,6 @@ I am looking for writings&#x2F;tutorials&#x2F;videos which describe a specific t
 From Linux to Kubernetes: a curated, community-driven collection of free DevOps labs, challenges, and end-to-end projects—learn by doing and build real-world skills, not just read theory.
 
 [Original Repository](https://github.com/deepakkumar-platform/DevOps-Learn-By-Doing) | [Source: Github](https://github.com/deepakkumar-platform/DevOps-Learn-By-Doing)
-
-### stephrobert/awesome-french-devops
-**Source:** Github | **Difficulty:** Intermediate
-**Tech Stack:** ansible, awesome, awesome-list, awesome-lists, devops
-
-Une liste de liens permettant de se former aux outils utilisés dans le domaine du Devops
-
-[Original Repository](https://github.com/stephrobert/awesome-french-devops) | [Source: Github](https://github.com/stephrobert/awesome-french-devops)
-
-### Uncloud - Tool for deploying containerised apps across servers without k8s
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://uncloud.run/) | [Source: Hackernews](https://uncloud.run/)
 
 ### Nix is a better Docker image builder than Docker's image builder
 **Source:** Hackernews | **Difficulty:** Intermediate
@@ -1549,6 +1252,48 @@ Une liste de liens permettant de se former aux outils utilisés dans le domaine 
 
 [Original Post](https://blog.alexellis.io/docker-is-deleting-open-source-images/) | [Source: Hackernews](https://blog.alexellis.io/docker-is-deleting-open-source-images/)
 
+### Minecraft as a Kubernetes admin tool
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+
+
+[Original Post](https://eric-jadi.medium.com/minecraft-as-a-k8s-admin-tool-cf16f890de42) | [Source: Hackernews](https://eric-jadi.medium.com/minecraft-as-a-k8s-admin-tool-cf16f890de42)
+
+### Docker for Windows won't run if Razer Synapse driver management tool is running
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+
+
+[Original Post](https://twitter.com/Foone/status/1229641258370355200) | [Source: Hackernews](https://twitter.com/Foone/status/1229641258370355200)
+
+### Dive – A tool for exploring each layer in a Docker image
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+
+
+[Original Post](https://github.com/wagoodman/dive) | [Source: Hackernews](https://github.com/wagoodman/dive)
+
+### Kubernetes for personal projects? No thanks
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+
+
+[Original Post](https://carlosrdrz.es/kubernetes-for-small-projects/) | [Source: Hackernews](https://carlosrdrz.es/kubernetes-for-small-projects/)
+
+### Kubernetes Is a Surprisingly Affordable Platform for Personal Projects
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+
+
+[Original Post](http://www.doxsey.net/blog/kubernetes--the-surprisingly-affordable-platform-for-personal-projects) | [Source: Hackernews](http://www.doxsey.net/blog/kubernetes--the-surprisingly-affordable-platform-for-personal-projects)
+
+### A new upstream project to break up Docker into independent components
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+
+
+[Original Post](https://github.com/moby/moby/pull/32691) | [Source: Hackernews](https://github.com/moby/moby/pull/32691)
+
 
 ## Cybersecurity
 
@@ -1560,13 +1305,13 @@ An open-source user mode debugger for Windows. Optimized for reverse engineering
 
 [Original Repository](https://github.com/x64dbg/x64dbg) | [Source: Github](https://github.com/x64dbg/x64dbg)
 
-### home-assistant/core
+### SpecialCyCi/AndroidResideMenu
 **Source:** Github | **Difficulty:** Intermediate
-**Tech Stack:** Python, asyncio, hacktoberfest, home-automation, internet-of-things
+**Tech Stack:** Java
 
-:house_with_garden: Open source home automation that puts local control and privacy first.
+The idea of ResideMenu is from Dribbble 1 and 2. It has come true and run in iOS devices. iOS ResideMenu This project is the RefsideMenu Android version. The visual effect is partly referred to iOS version of ResideMenu. And thanks to the authors for the above idea and contribution. 
 
-[Original Repository](https://github.com/home-assistant/core) | [Source: Github](https://github.com/home-assistant/core)
+[Original Repository](https://github.com/SpecialCyCi/AndroidResideMenu) | [Source: Github](https://github.com/SpecialCyCi/AndroidResideMenu)
 
 ### pocketbase/pocketbase
 **Source:** Github | **Difficulty:** Intermediate
@@ -1576,12 +1321,19 @@ Open Source realtime backend in 1 file
 
 [Original Repository](https://github.com/pocketbase/pocketbase) | [Source: Github](https://github.com/pocketbase/pocketbase)
 
-### Ask HN: Good alternatives to Claude?
+### Vim flaw allows Linux, macOS command execution when opening files
 **Source:** Hackernews | **Difficulty:** Intermediate
 
-OK, after recent events, I guess I&#x27;m going to deClaude. Unfortunate, as I <i>really</i> liked Opus 5.5 in the first month or two when it came out, but it&#x27;s now borderline unusable; it makes too many weird changes on its own, for &quot;safety&quot; or just for the sake of what it considers ...
+<a href="https:&#x2F;&#x2F;www.bleepingcomputer.com&#x2F;news&#x2F;security&#x2F;vim-flaw-lets-a-crafted-text-file-run-commands-when-opened&#x2F;" rel="nofollow">https:&#x2F;&#x2F;www.bleepingcomputer.com&#x2F;news&#x2F;security&#x2F;vim-flaw-lets...</a>
 
-[Original Post](https://news.ycombinator.com/item?id=51139409) | [Source: Hackernews](https://news.ycombinator.com/item?id=51139409)
+[Original Post](https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh) | [Source: Hackernews](https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh)
+
+### Cloudlflare builds OAuth with Claude and publishes all the prompts
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+See also <a href="https:&#x2F;&#x2F;github.com&#x2F;cloudflare&#x2F;workers-oauth-provider&#x2F;commits&#x2F;main&#x2F;?after=fe8dbd46fb8e8e25fc1bef7ea0114aa7e402617d+104">https:&#x2F;&#x2F;github.com&#x2F;cloudflare&#x2F;workers-oauth-provider&#x2F;commits...</a> (via <a href="https:&#x2F;&#x2F;new...
+
+[Original Post](https://github.com/cloudflare/workers-oauth-provider/) | [Source: Hackernews](https://github.com/cloudflare/workers-oauth-provider/)
 
 ### Show HN: I made tool that let's you see everything about any website
 **Source:** Hackernews | **Difficulty:** Intermediate
@@ -1590,14 +1342,6 @@ Yes, it&#x27;s open source: <a href="https:&#x2F;&#x2F;github.com&#x2F;lissy93&#
 
 [Original Post](https://v1.web-check.xyz/) | [Source: Hackernews](https://v1.web-check.xyz/)
 
-### Show HN: I made a privacy friendly and simple app to track my menstruation
-**Source:** Hackernews | **Difficulty:** Beginner
-
-Hey HN,
-after the app I actually used to track my period wanted me to log in and save my data in the cloud, I decided to write my own.<p>Most apps in this area are based on a subscription model and display far too much information anyway.<p>For me, a simple calendar is enough where I can add a few n...
-
-[Original Post](https://play.google.com/store/apps/details?id=earlyowlsoftware.justme.justme&hl=en_US) | [Source: Hackernews](https://play.google.com/store/apps/details?id=earlyowlsoftware.justme.justme&hl=en_US)
-
 ### 0xrajneesh/Ethical-Hacking-Projects-for-beginners
 **Source:** Github | **Difficulty:** Beginner
 **Tech Stack:** ethical-hacking, ethical-hacking-tools, penetration-testing, penetration-testing-tools
@@ -1605,13 +1349,6 @@ after the app I actually used to track my period wanted me to log in and save my
 Hands-on ethical hacking projects for beginners, covering network scanning, web app testing, password cracking, honeypots, Wi-Fi auditing, phishing, and SQL injection.
 
 [Original Repository](https://github.com/0xrajneesh/Ethical-Hacking-Projects-for-beginners) | [Source: Github](https://github.com/0xrajneesh/Ethical-Hacking-Projects-for-beginners)
-
-### End-to-End Encryption Is Not the End of the Story: Signal, WhatsApp [video]
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co) | [Source: Hackernews](https://media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co)
 
 ### .NET Framework flaw lets unauthenticated attackers run code
 **Source:** Hackernews | **Difficulty:** Intermediate
@@ -1627,6 +1364,13 @@ Hands-on ethical hacking projects for beginners, covering network scanning, web 
 
 [Original Post](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria) | [Source: Hackernews](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria)
 
+### Anthropic's open-source framework for AI-powered vulnerability discovery
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+
+
+[Original Post](https://github.com/anthropics/defending-code-reference-harness) | [Source: Hackernews](https://github.com/anthropics/defending-code-reference-harness)
+
 ### Mozilla to UK regulators: VPNs are essential privacy and security tools
 **Source:** Hackernews | **Difficulty:** Intermediate
 
@@ -1640,6 +1384,13 @@ Hands-on ethical hacking projects for beginners, covering network scanning, web 
 
 
 [Original Post](https://github.com/microsoft/litebox) | [Source: Hackernews](https://github.com/microsoft/litebox)
+
+### Graphene OS: a security-enhanced Android build
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+
+
+[Original Post](https://lwn.net/SubscriberLink/1030004/898017c7953c0946/) | [Source: Hackernews](https://lwn.net/SubscriberLink/1030004/898017c7953c0946/)
 
 ### Apple pulls data protection tool after UK government security row
 **Source:** Hackernews | **Difficulty:** Intermediate
@@ -1690,13 +1441,6 @@ Hands-on ethical hacking projects for beginners, covering network scanning, web 
 
 [Original Post](https://www.chromium.org/Home/chromium-security/memory-safety) | [Source: Hackernews](https://www.chromium.org/Home/chromium-security/memory-safety)
 
-### Age: A simple, modern and secure file encryption tool
-**Source:** Hackernews | **Difficulty:** Beginner
-
-
-
-[Original Post](https://github.com/FiloSottile/age) | [Source: Hackernews](https://github.com/FiloSottile/age)
-
 
 ## Data Engineering
 
@@ -1708,34 +1452,51 @@ Build a data warehouse in SQL Server from two source systems, a CRM and an ERP, 
 
 [Original Repository](https://github.com/DataWithBaraa/sql-data-warehouse-project) | [Source: Github](https://github.com/DataWithBaraa/sql-data-warehouse-project)
 
-### A Farmer Donated Land to Turn into a Park. The City Is Building a Data Center
+### redis/redis
+**Source:** Github | **Difficulty:** Advanced
+**Tech Stack:** C, cache, caching, database, distributed-systems
+
+For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine.
+
+[Original Repository](https://github.com/redis/redis) | [Source: Github](https://github.com/redis/redis)
+
+### Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer
 **Source:** Hackernews | **Difficulty:** Intermediate
 
-<a href="https:&#x2F;&#x2F;www.tomshardware.com&#x2F;tech-industry&#x2F;farmer-donates-land-for-a-park-city-sells-it-for-data-center-development-usd10-gift-became-usd10m-for-city-government-with-usd30m-tax-expected-over-next-decade" rel="nofollow">https:&#x2F;&#x2F;www.tomshardware.com&#x2F;tech-ind...
+A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my &quot;retirement plan&quot; except I was able to do it before I retired...<p>AI Disclaimer: site was written with heavy AI assistance (<a href="https:&#x2F;&#...
 
-[Original Post](https://www.404media.co/a-farmer-donated-land-to-turn-into-a-park-the-city-is-building-a-massive-data-center-instead/) | [Source: Hackernews](https://www.404media.co/a-farmer-donated-land-to-turn-into-a-park-the-city-is-building-a-massive-data-center-instead/)
+[Original Post](https://ooopsie.dev/) | [Source: Hackernews](https://ooopsie.dev/)
 
-### Build your own database
+### Show HN: HackerBooks – HackerTube, but for books mentioned on HN
 **Source:** Hackernews | **Difficulty:** Intermediate
 
-Content source: Designing Data-Intensive Applications
-<a href="https:&#x2F;&#x2F;www.oreilly.com&#x2F;library&#x2F;view&#x2F;designing-data-intensive-applications&#x2F;9781491903063&#x2F;" rel="nofollow">https:&#x2F;&#x2F;www.oreilly.com&#x2F;library&#x2F;view&#x2F;designing-data-intensiv...</a>
+Saw Karpathy&#x27;s HackerTube and wanted the same thing for books. So I had Claude build one (Opus 5.5).<p>It&#x27;s ~16.5k books that at least two different HN commenters brought up, from 2007 till now. Each book links back to the comments that mentioned it. Data is downloadable from the about pag...
 
-[Original Post](https://www.nan.fyi/database) | [Source: Hackernews](https://www.nan.fyi/database)
+[Original Post](https://hackerbooks.org) | [Source: Hackernews](https://hackerbooks.org)
 
-### Codex Desktop sends raw Git diffs to analytics with analytics disabled
-**Source:** Hackernews | **Difficulty:** Intermediate
+### KalyanM45/AI-Project-Gallery
+**Source:** Github | **Difficulty:** Advanced
+**Tech Stack:** ai-projects, artificial-intelligence-projects, computer-vision-projects, data-science-projects, deep-learning-projects
 
+This Repository Contain All the Artificial Intelligence Projects such as Machine Learning, Deep Learning and Generative AI that I have done while understanding Advanced Techniques & Concepts.
 
+[Original Repository](https://github.com/KalyanM45/AI-Project-Gallery) | [Source: Github](https://github.com/KalyanM45/AI-Project-Gallery)
 
-[Original Post](https://github.com/openai/codex/issues/71902) | [Source: Hackernews](https://github.com/openai/codex/issues/71902)
+### youssefHosni/Awesome-AI-Data-Guided-Projects
+**Source:** Github | **Difficulty:** Advanced
+**Tech Stack:** ai, computer-vision, datascience, deep-learning, llm
 
-### Windows 11 is collecting data on which coding agents and developer tools you use
-**Source:** Hackernews | **Difficulty:** Intermediate
+A curated list of data science & AI guided projects to start building your portfolio
 
+[Original Repository](https://github.com/youssefHosni/Awesome-AI-Data-Guided-Projects) | [Source: Github](https://github.com/youssefHosni/Awesome-AI-Data-Guided-Projects)
 
+### NirantK/awesome-project-ideas
+**Source:** Github | **Difficulty:** Advanced
+**Tech Stack:** awesome, awesome-list, classification, dataset, deep-learning
 
-[Original Post](https://xusheng.dev/posts/windows-coding-agent-telemetry/) | [Source: Hackernews](https://xusheng.dev/posts/windows-coding-agent-telemetry/)
+Curated list of Machine Learning, NLP, Vision, Recommender Systems Project Ideas
+
+[Original Repository](https://github.com/NirantK/awesome-project-ideas) | [Source: Github](https://github.com/NirantK/awesome-project-ideas)
 
 ### Ggwave: Tiny Data-over-Sound Library
 **Source:** Hackernews | **Difficulty:** Intermediate
@@ -1771,13 +1532,6 @@ Content source: Designing Data-Intensive Applications
 
 
 [Original Post](https://blog.jgc.org/2023/08/retrieving-1tb-of-data-from-faulty.html) | [Source: Hackernews](https://blog.jgc.org/2023/08/retrieving-1tb-of-data-from-faulty.html)
-
-### Lets-Plot: An open-source plotting library for statistical data
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://lets-plot.org/) | [Source: Hackernews](https://lets-plot.org/)
 
 ### Anna’s Archive: Open-source data library
 **Source:** Hackernews | **Difficulty:** Intermediate
@@ -1821,13 +1575,6 @@ Content source: Designing Data-Intensive Applications
 
 [Original Post](https://github.com/tezc/sc) | [Source: Hackernews](https://github.com/tezc/sc)
 
-### Free Postgres databases for small projects
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://fly.io/blog/free-postgres/) | [Source: Hackernews](https://fly.io/blog/free-postgres/)
-
 ### Things I learned from building a production database
 **Source:** Hackernews | **Difficulty:** Advanced
 
@@ -1835,30 +1582,58 @@ Content source: Designing Data-Intensive Applications
 
 [Original Post](https://maheshba.bitbucket.io/blog/2021/10/19/42Things.html) | [Source: Hackernews](https://maheshba.bitbucket.io/blog/2021/10/19/42Things.html)
 
-### Prettymaps: Small Python library to draw customized maps from OpenStreetMap data
+### Building a data team at a mid-stage startup
 **Source:** Hackernews | **Difficulty:** Intermediate
 
 
 
-[Original Post](https://github.com/marceloprates/prettymaps) | [Source: Hackernews](https://github.com/marceloprates/prettymaps)
+[Original Post](https://erikbern.com/2021/07/07/the-data-team-a-short-story.html) | [Source: Hackernews](https://erikbern.com/2021/07/07/the-data-team-a-short-story.html)
 
 
 ## Automation
 
-### freqtrade/freqtrade
-**Source:** Github | **Difficulty:** Intermediate
-**Tech Stack:** Python, algorithmic-trading, bitcoin, cryptocurrencies, cryptocurrency
+### mathworks/MATLAB-Simulink-Challenge-Project-Hub
+**Source:** Github | **Difficulty:** Advanced
+**Tech Stack:** HTML, ai, autonomous, capstone, capstone-project
 
-Free, open source crypto trading bot
+This MATLAB and Simulink Challenge Project Hub contains a list of research and design project ideas. These projects will help you gain practical experience and insight into technology trends and industry directions.
 
-[Original Repository](https://github.com/freqtrade/freqtrade) | [Source: Github](https://github.com/freqtrade/freqtrade)
+[Original Repository](https://github.com/mathworks/MATLAB-Simulink-Challenge-Project-Hub) | [Source: Github](https://github.com/mathworks/MATLAB-Simulink-Challenge-Project-Hub)
 
-### Claude Opus 5.6 silently sabotaged project over its own ethical judgments
+### Show HN: isometric.nyc – giant isometric pixel art map of NYC
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+Hey HN! I wanted to share something I built over the last few weeks: isometric.nyc is a massive isometric pixel art map of NYC, built with nano banana and coding agents.<p>I didn&#x27;t write a single line of code.<p>Of course no-code doesn&#x27;t mean no-engineering. This project took a lot more ma...
+
+[Original Post](https://cannoneyed.com/isometric-nyc/) | [Source: Hackernews](https://cannoneyed.com/isometric-nyc/)
+
+### Show HN: OpenFreeMap – Open-Source Map Hosting
+**Source:** Hackernews | **Difficulty:** Advanced
+
+Hi HN,<p>After 9 years of running my own OpenStreetMap tile server infra for MapHub (<a href="https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=11389989">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=11389989</a>), I&#x27;ve open-sourced it and launched OpenFreeMap.<p>You can either self-hos...
+
+[Original Post](https://openfreemap.org/) | [Source: Hackernews](https://openfreemap.org/)
+
+### Ask HN: What is the most useless project you have worked on?
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+If you&#x27;re feeling useless, remember that I exist.<p>Let me give you some context. I work in the pipeline automation department of a company. Last month, our team decided to deprecate an internal tool due to several maintenance issues. So we created a pipeline that automates the implementation o...
+
+[Original Post](https://news.ycombinator.com/item?id=39942397) | [Source: Hackernews](https://news.ycombinator.com/item?id=39942397)
+
+### Show HN: PostgresML, now with analytics and project management
+**Source:** Hackernews | **Difficulty:** Beginner
+
+We&#x27;ve been hard at work for a few weeks and thought it&#x27;s time for another update.<p>In case you missed our first post, PostgresML is an end-to-end machine learning solution, running alongside your favorite database.<p>This time we have more of a suite offering: project management, visibili...
+
+[Original Post](https://postgresml.org) | [Source: Hackernews](https://postgresml.org)
+
+### What if the bottleneck is software demand, not supply?
 **Source:** Hackernews | **Difficulty:** Intermediate
 
 
 
-[Original Post](https://twitter.com/GeorgeLubaretsi/status/2138044288638337072) | [Source: Hackernews](https://twitter.com/GeorgeLubaretsi/status/2138044288638337072)
+[Original Post](https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/) | [Source: Hackernews](https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/)
 
 ### Stringman, an $800 open-source room scale gripper robot
 **Source:** Hackernews | **Difficulty:** Intermediate
@@ -1867,13 +1642,6 @@ Free, open source crypto trading bot
 
 [Original Post](https://neufangled.com/) | [Source: Hackernews](https://neufangled.com/)
 
-### The Grid, a factory-scale robot in Massachusetts that builds PCBs on demand
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://www.circuithub.com/post/unveiling-the-grid) | [Source: Hackernews](https://www.circuithub.com/post/unveiling-the-grid)
-
 ### Oomwoo, an open-source robot vacuum you build yourself
 **Source:** Hackernews | **Difficulty:** Intermediate
 
@@ -1881,33 +1649,12 @@ Free, open source crypto trading bot
 
 [Original Post](https://makerspet.com/blog/building-an-open-source-robot-vacuum-meet-oomwoo/) | [Source: Hackernews](https://makerspet.com/blog/building-an-open-source-robot-vacuum-meet-oomwoo/)
 
-### Sabotaging projects by overthinking, scope creep, and structural diffing
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://kevinlynagh.com/newsletter/2026_04_overthinking/) | [Source: Hackernews](https://kevinlynagh.com/newsletter/2026_04_overthinking/)
-
 ### Open Source Farming Robot
 **Source:** Hackernews | **Difficulty:** Intermediate
 
 
 
 [Original Post](https://farm.bot/) | [Source: Hackernews](https://farm.bot/)
-
-### Twitter says Musk’s spam analysis used tool that called his own account a bot
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://arstechnica.com/tech-policy/2022/08/twitter-says-musks-spam-analysis-used-tool-that-called-his-own-account-a-bot/) | [Source: Hackernews](https://arstechnica.com/tech-policy/2022/08/twitter-says-musks-spam-analysis-used-tool-that-called-his-own-account-a-bot/)
-
-### Macron says France will build new nuclear energy reactors
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://www.reuters.com/business/energy/macron-says-france-will-build-more-nuclear-energy-reactors-2021-11-09/) | [Source: Hackernews](https://www.reuters.com/business/energy/macron-says-france-will-build-more-nuclear-energy-reactors-2021-11-09/)
 
 ### Build tools around workflows, not workflows around tools
 **Source:** Hackernews | **Difficulty:** Intermediate
@@ -1923,36 +1670,77 @@ Free, open source crypto trading bot
 
 [Original Post](https://www.home-assistant.io/) | [Source: Hackernews](https://www.home-assistant.io/)
 
-### Google’s robots.txt parser is now open source
+### How I've built a profitable Slack bot as a side project in Rails
 **Source:** Hackernews | **Difficulty:** Intermediate
 
 
 
-[Original Post](https://opensource.googleblog.com/2019/07/googles-robotstxt-parser-is-now-open.html) | [Source: Hackernews](https://opensource.googleblog.com/2019/07/googles-robotstxt-parser-is-now-open.html)
-
-### GitHub launches Actions, its workflow automation tool
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://techcrunch.com/2018/10/16/github-launches-actions-its-workflow-automation-tool/) | [Source: Hackernews](https://techcrunch.com/2018/10/16/github-launches-actions-its-workflow-automation-tool/)
-
-### Apple has acquired Workflow, an automation tool for iPad and iPhone
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://techcrunch.com/2017/03/22/apple-has-acquired-workflow-a-powerful-automation-tool-for-ipad-and-iphone/) | [Source: Hackernews](https://techcrunch.com/2017/03/22/apple-has-acquired-workflow-a-powerful-automation-tool-for-ipad-and-iphone/)
-
-### Kids should be building rockets and robots, not taking standardized tests
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](http://www.slate.com/articles/technology/future_tense/2012/06/maker_faire_and_science_education_american_kids_should_be_building_rockets_and_robots_not_taking_standardized_tests_.html) | [Source: Hackernews](http://www.slate.com/articles/technology/future_tense/2012/06/maker_faire_and_science_education_american_kids_should_be_building_rockets_and_robots_not_taking_standardized_tests_.html)
+[Original Post](https://pawelurbanek.com/profitable-slack-bot-rails) | [Source: Hackernews](https://pawelurbanek.com/profitable-slack-bot-rails)
 
 
 ## Mobile
+
+### nishant-Tiwari24/company-wise-projects
+**Source:** Github | **Difficulty:** Intermediate
+**Tech Stack:** TypeScript, placements, portfolio, project-ideas, resume
+
+Company-specific project ideas, so your resume stands out for the exact company you're applying to.
+
+[Original Repository](https://github.com/nishant-Tiwari24/company-wise-projects) | [Source: Github](https://github.com/nishant-Tiwari24/company-wise-projects)
+
+### concord-net/FlClash
+**Source:** Github | **Difficulty:** Beginner
+**Tech Stack:** Dart, clash, clash-meta, flutter, hysteria
+
+A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.
+
+[Original Repository](https://github.com/concord-net/FlClash) | [Source: Github](https://github.com/concord-net/FlClash)
+
+### rustdesk/rustdesk
+**Source:** Github | **Difficulty:** Intermediate
+**Tech Stack:** Rust, android, anydesk, dart, flatpak
+
+An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.
+
+[Original Repository](https://github.com/rustdesk/rustdesk) | [Source: Github](https://github.com/rustdesk/rustdesk)
+
+### jonkykong/SideMenu
+**Source:** Github | **Difficulty:** Beginner
+**Tech Stack:** Swift, carthage, cocoapods, menu, menus
+
+Simple side/slide menu control for iOS, no code necessary! Lots of customization. Add it to your project in 5 minutes or less.
+
+[Original Repository](https://github.com/jonkykong/SideMenu) | [Source: Github](https://github.com/jonkykong/SideMenu)
+
+### OpenCut-app/editor
+**Source:** Github | **Difficulty:** Intermediate
+**Tech Stack:** TypeScript, editor, oss, videoeditor
+
+The open-source CapCut alternative
+
+[Original Repository](https://github.com/OpenCut-app/editor) | [Source: Github](https://github.com/OpenCut-app/editor)
+
+### Show HN: My $300 embroidery machine needed a subscription, so I built my own app
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+<a href="https:&#x2F;&#x2F;x.com&#x2F;simpsoka&#x2F;status&#x2F;2115254318161182876" rel="nofollow">https:&#x2F;&#x2F;x.com&#x2F;simpsoka&#x2F;status&#x2F;2115254318161182876</a>
+
+[Original Post](https://github.com/simpsoka/zigzag) | [Source: Hackernews](https://github.com/simpsoka/zigzag)
+
+### Build your own database
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+Content source: Designing Data-Intensive Applications
+<a href="https:&#x2F;&#x2F;www.oreilly.com&#x2F;library&#x2F;view&#x2F;designing-data-intensive-applications&#x2F;9781491903063&#x2F;" rel="nofollow">https:&#x2F;&#x2F;www.oreilly.com&#x2F;library&#x2F;view&#x2F;designing-data-intensiv...</a>
+
+[Original Post](https://www.nan.fyi/database) | [Source: Hackernews](https://www.nan.fyi/database)
+
+### Show HN: Free, in-browser PDF editor
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+Add text, input boxes, pictures, signatures, delete pages, merge PDFs and password protect them. All happening in the browser, 100% free and no sign-up.
+
+[Original Post](https://breezepdf.com) | [Source: Hackernews](https://breezepdf.com)
 
 ### Show HN: Seven39, a social media app that is only open for 3 hours every evening
 **Source:** Hackernews | **Difficulty:** Intermediate
@@ -1961,13 +1749,70 @@ I built this site as a quick test if a time boxed social media experience feels 
 
 [Original Post](https://www.seven39.com) | [Source: Hackernews](https://www.seven39.com)
 
-### odoo/odoo
+### Travis CI is no longer providing CI minutes for open source projects
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+I guess it was inevitable <a href="https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=19219216" rel="nofollow">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=19219216</a><p><a href="https:&#x2F;&#x2F;twitter.com&#x2F;james_hilliard&#x2F;status&#x2F;1336081776691843072" rel="nofollow">https:&#x...
+
+[Original Post](https://news.ycombinator.com/item?id=25338983) | [Source: Hackernews](https://news.ycombinator.com/item?id=25338983)
+
+### Ask HN: What are your favorite low-coding apps / tools as a developer?
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+Since low-coding is super trendy these days, I was wondering if there are actually useful apps not only for non-devs but also for lazy-devs?<p>I tried couple of no-code apps, but found them inflexible –not really giving you the opportunity to dive-in and customize.
+
+[Original Post](https://news.ycombinator.com/item?id=22786853) | [Source: Hackernews](https://news.ycombinator.com/item?id=22786853)
+
+### Ask HN: How to find profitable side project idea?
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+Hi there HNers,<p>Last summer I worked on a startup as lead developer. I learnt about running a startup and talking to users while working there. I have now quit working there to focus on my studies (second year university in London).<p>I would like to work on a side project that eventually would le...
+
+[Original Post](https://news.ycombinator.com/item?id=19164037) | [Source: Hackernews](https://news.ycombinator.com/item?id=19164037)
+
+### Ask HN: How to come up with monetizable side project ideas?
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+I love building small tools which solve problems I myself face in my day to day life. Having been worked in different companies over the last 4 years, I feel I&#x27;ve acquired enough knowledge to develop big applications(big enough to make money) on my own.<p>I was wondering, how one can come up wi...
+
+[Original Post](https://news.ycombinator.com/item?id=18047553) | [Source: Hackernews](https://news.ycombinator.com/item?id=18047553)
+
+### Ask HN: How to sell your app/side project while working full-time?
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+As in B2B sales, where nearly all potential clients are only open Monday - Friday.
+
+[Original Post](https://news.ycombinator.com/item?id=14912468) | [Source: Hackernews](https://news.ycombinator.com/item?id=14912468)
+
+### Awesome-Server-Side-Swift/TheList
 **Source:** Github | **Difficulty:** Intermediate
-**Tech Stack:** Python, apps, business, erp, management
+**Tech Stack:** Swift
 
-Odoo. Open Source Apps To Grow Your Business.
+A list of Awesome Server Side Swift 3 projects
 
-[Original Repository](https://github.com/odoo/odoo) | [Source: Github](https://github.com/odoo/odoo)
+[Original Repository](https://github.com/Awesome-Server-Side-Swift/TheList) | [Source: Github](https://github.com/Awesome-Server-Side-Swift/TheList)
+
+### Ask HN: What happened to Proposition HN? ("$8000 for your side project")
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+Long ago, an anonymous user offered to pay $8000 to several people to build side projects.[1] The blog for the project hasn&#x27;t been updated[2] since January, and the names of those selected were never made public.<p>Is anyone involved able to comment?<p>[1] https:&#x2F;&#x2F;news.ycombinator.com...
+
+[Original Post](https://news.ycombinator.com/item?id=6239304) | [Source: Hackernews](https://news.ycombinator.com/item?id=6239304)
+
+### Show HN: SideProjects.com - 37 Bootstrapped Profitable Projects
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+Have been working on this for months, hope you guys will like it. Feel free to share your own side project in the comments.
+
+[Original Post](http://www.sideprojects.com/) | [Source: Hackernews](http://www.sideprojects.com/)
+
+### dkhamsing/open-source-ios-apps
+**Source:** Github | **Difficulty:** Intermediate
+**Tech Stack:** app, apple, apple-tv, apple-vision-pro, awesome
+
+:iphone: Collaborative List of Open-Source iOS Apps
+
+[Original Repository](https://github.com/dkhamsing/open-source-ios-apps) | [Source: Github](https://github.com/dkhamsing/open-source-ios-apps)
 
 ### tharwatsamy/Flutter-Beginners-Projects
 **Source:** Github | **Difficulty:** Beginner
@@ -1984,128 +1829,8 @@ Odoo. Open Source Apps To Grow Your Business.
 
 [Original Post](https://github.com/glushchenko/fsnotes/discussions/2056) | [Source: Hackernews](https://github.com/glushchenko/fsnotes/discussions/2056)
 
-### Show HN: Bigwords.page – Turn any screen into a sign. The URL is the app
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://bigwords.page/) | [Source: Hackernews](https://bigwords.page/)
-
-### AnyPS5: Port PS5 binaries to PC without emulation (87% system libraries mapped)
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://github.com/boykopovar/AnyPS5) | [Source: Hackernews](https://github.com/boykopovar/AnyPS5)
-
-### Building and shipping Mac and iOS apps without opening Xcode
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://scottwillsey.com/building-and-shipping-mac-and-ios-apps-without-ever-opening-xcode/) | [Source: Hackernews](https://scottwillsey.com/building-and-shipping-mac-and-ios-apps-without-ever-opening-xcode/)
-
-### Nightingale – open-source karaoke app that works with any song on your computer
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://nightingale.cafe/) | [Source: Hackernews](https://nightingale.cafe/)
-
-### Your app subscription is now my weekend project
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://rselbach.com/your-sub-is-now-my-weekend-project) | [Source: Hackernews](https://rselbach.com/your-sub-is-now-my-weekend-project)
-
-### Apple is open sourcing Swift Build
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://www.swift.org/blog/the-next-chapter-in-swift-build-technologies/) | [Source: Hackernews](https://www.swift.org/blog/the-next-chapter-in-swift-build-technologies/)
-
-### Show HN: App that asks ‘why?’ every time you unlock your phone
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://play.google.com/store/apps/details?id=com.actureunlock&hl=en_US) | [Source: Hackernews](https://play.google.com/store/apps/details?id=com.actureunlock&hl=en_US)
-
-### Show HN: Konty – A Balsamiq-alternative lo-fi wireframe tool for modern apps
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://konty.app/http://localhost:4321/) | [Source: Hackernews](https://konty.app/http://localhost:4321/)
-
-### Whisky: Wine supercharged with the power of Apple's game porting toolkit
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://getwhisky.app) | [Source: Hackernews](https://getwhisky.app)
-
-### Tools to Download Netflix / Disney / Apple TV Content
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://github.com/widevinedump) | [Source: Hackernews](https://github.com/widevinedump)
-
-### Library Genesis Desktop app, now with IPFS support
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://wiki.mhut.org/software:libgen_desktop) | [Source: Hackernews](https://wiki.mhut.org/software:libgen_desktop)
-
-### Show HN: My wife is pregnant; naturally I made a baby-name app to prepare
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://nomdebebe.app/) | [Source: Hackernews](https://nomdebebe.app/)
-
-### Libimobiledevice – Open-source library to communicate with iOS devices natively
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://libimobiledevice.org/) | [Source: Hackernews](https://libimobiledevice.org/)
-
-### Show HN: Beeper – All Your Chats in One App
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://www.beeperhq.com/?hn) | [Source: Hackernews](https://www.beeperhq.com/?hn)
-
-### Asahi Linux: Linux on Apple Silicon project
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://asahilinux.org/) | [Source: Hackernews](https://asahilinux.org/)
-
-### Waypoint: Build, deploy, and release applications across any platform
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://www.hashicorp.com/blog/announcing-waypoint) | [Source: Hackernews](https://www.hashicorp.com/blog/announcing-waypoint)
-
 
 ## Java
-
-### EschatiaLabs/localdive
-**Source:** Github | **Difficulty:** Advanced
-**Tech Stack:** Python, ai-agent, computer-use, desktop-automation, good-first-issue
-
-The #1 fully local, free and open source alternative to OpenAI Skydive. Talk to your computer and it does the task: localdive listens, answers, points and clicks with local models on macOS, Windows and Linux. Install with npm, npx, Homebrew or Scoop.
-
-[Original Repository](https://github.com/EschatiaLabs/localdive) | [Source: Github](https://github.com/EschatiaLabs/localdive)
 
 ### mib2h/mib2h-cluster-map
 **Source:** Github | **Difficulty:** Intermediate
@@ -2115,62 +1840,6 @@ Your phone's map on the digital cluster of VW-group cars with a Harman MIB2/MIB2
 
 [Original Repository](https://github.com/mib2h/mib2h-cluster-map) | [Source: Github](https://github.com/mib2h/mib2h-cluster-map)
 
-### blixvip/NullMotion
-**Source:** Github | **Difficulty:** Advanced
-**Tech Stack:** HTML, after-effects-alternative, ai-video, animation, breakdown
-
-Play a finished motion-graphics ad in sync with the rough drafts it grew from, and export the breakdown as MP4.
-
-[Original Repository](https://github.com/blixvip/NullMotion) | [Source: Github](https://github.com/blixvip/NullMotion)
-
-### gamedev-skills/awesome-gamedev-agent-skills
-**Source:** Github | **Difficulty:** Intermediate
-**Tech Stack:** Python, agent-skills, awesome-list, bevy, claude-code
-
-Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game development skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more engines, with a router that picks what your project needs. Game Loop turns a rough idea into a playable game and refines it through playtests.
-
-[Original Repository](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | [Source: Github](https://github.com/gamedev-skills/awesome-gamedev-agent-skills)
-
-### bilawalsidhu/gods-eye-view
-**Source:** Github | **Difficulty:** Intermediate
-**Tech Stack:** JavaScript, 3d-globe, cesium, flight-tracking, geospatial
-
-God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai
-
-[Original Repository](https://github.com/bilawalsidhu/gods-eye-view) | [Source: Github](https://github.com/bilawalsidhu/gods-eye-view)
-
-### jo-duchan/tapflow
-**Source:** Github | **Difficulty:** Intermediate
-**Tech Stack:** TypeScript, android, android-emulator, app-testing, appetize-alternative
-
-Open-source, self-hosted iOS and Android app testing for the whole team, on your own Macs. Manual testing in the browser, AI agent testing through MCP, and automated regression testing in CI.
-
-[Original Repository](https://github.com/jo-duchan/tapflow) | [Source: Github](https://github.com/jo-duchan/tapflow)
-
-### career-ops-hq/career-ops
-**Source:** Github | **Difficulty:** Intermediate
-**Tech Stack:** JavaScript, agent-skills, ai-agent, ai-job-search, ats
-
-Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs local...
-
-[Original Repository](https://github.com/career-ops-hq/career-ops) | [Source: Github](https://github.com/career-ops-hq/career-ops)
-
-### lingdojo/kana-dojo
-**Source:** Github | **Difficulty:** Beginner
-**Tech Stack:** TypeScript, beginner, beginner-friendly, contribute, contribution
-
-Aesthetic, minimalist platform for learning Japanese inspired by Duolingo and Monkeytype, built with Next.js and sponsored by Vercel. Beginner-friendly with plenty of good first issues - all contributions are welcome!
-
-[Original Repository](https://github.com/lingdojo/kana-dojo) | [Source: Github](https://github.com/lingdojo/kana-dojo)
-
-### bytedance/deer-flow
-**Source:** Github | **Difficulty:** Advanced
-**Tech Stack:** Python, agent, agentic, agentic-framework, agentic-workflow
-
-An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.
-
-[Original Repository](https://github.com/bytedance/deer-flow) | [Source: Github](https://github.com/bytedance/deer-flow)
-
 ### GeorgeEnglezos/Scrcpy-GUI
 **Source:** Github | **Difficulty:** Beginner
 **Tech Stack:** Dart, emulation, gaming, remote-control, scrcpy
@@ -2178,14 +1847,6 @@ An open-source long-horizon SuperAgent harness that researches, codes, and creat
 An unofficial beginner-friendly user interface for the Scrcpy Project
 
 [Original Repository](https://github.com/GeorgeEnglezos/Scrcpy-GUI) | [Source: Github](https://github.com/GeorgeEnglezos/Scrcpy-GUI)
-
-### EkiZR/Portofolio_V5
-**Source:** Github | **Difficulty:** Intermediate
-**Tech Stack:** JavaScript, dashboard, portofolio, portofolio-website, reactjs
-
-Personal portfolio built with React + Supabase, featuring an admin dashboard for managing projects, certificates, and comments.
-
-[Original Repository](https://github.com/EkiZR/Portofolio_V5) | [Source: Github](https://github.com/EkiZR/Portofolio_V5)
 
 ### prem-k-r/MaterialYouNewTab
 **Source:** Github | **Difficulty:** Beginner
@@ -2195,29 +1856,316 @@ MY NewTab: A Simple New Tab (browser's home page) inspired with Google's 'Materi
 
 [Original Repository](https://github.com/prem-k-r/MaterialYouNewTab) | [Source: Github](https://github.com/prem-k-r/MaterialYouNewTab)
 
-### adrianhajdin/yc_directory
+### NotHarshhaa/DevOps-Projects
+**Source:** Github | **Difficulty:** Advanced
+**Tech Stack:** Java, aws, beginner-friendly, devops, devops-learning
+
+🚀 Real-world DevOps projects for aspiring engineers — Beginner to Advanced. Covers AWS, Kubernetes, Docker, CI/CD, Terraform, Jenkins, and more. Hands-on learning with step-by-step guides.
+
+[Original Repository](https://github.com/NotHarshhaa/DevOps-Projects) | [Source: Github](https://github.com/NotHarshhaa/DevOps-Projects)
+
+### kishanrajput23/Java-Projects-Collections
+**Source:** Github | **Difficulty:** Advanced
+**Tech Stack:** Java, java, java-8, java-maven-ecs, java-programming
+
+A curated collection of diverse Java projects, showcasing various concepts, techniques, and applications. Ideal for learning, reference, and exploring different areas of Java programming from beginner exercises to advanced applications.
+
+[Original Repository](https://github.com/kishanrajput23/Java-Projects-Collections) | [Source: Github](https://github.com/kishanrajput23/Java-Projects-Collections)
+
+### team-spotube/spotube
 **Source:** Github | **Difficulty:** Intermediate
-**Tech Stack:** TypeScript, nextjs, nextjs15, react19, Nextjs
+**Tech Stack:** Kotlin, android, android-client, android-music-player, compose-multiplatform
 
-This project showcases the latest features of Next.js 15, including Next.js Form for seamless client-side form submissions, Unstable After for background tasks, Server Component HMR Cache for faster development, and Partial Prerendering for performance optimization.
+🎧 Open source music streaming app! Available for both desktop & mobile!
 
-[Original Repository](https://github.com/adrianhajdin/yc_directory) | [Source: Github](https://github.com/adrianhajdin/yc_directory)
+[Original Repository](https://github.com/team-spotube/spotube) | [Source: Github](https://github.com/team-spotube/spotube)
 
-### LeyckerS/moondownloader
+### coollabsio/coolify
 **Source:** Github | **Difficulty:** Intermediate
-**Tech Stack:** Python, aiohttp, asyncio, bulk-downloader, chrome-devtools-protocol
+**Tech Stack:** PHP, coolify, databases, deployment, docker
 
-Bulk file downloader for datanodes.to and fuckingfast.co — real-Chrome extraction over CDP, pure-HTTP extraction with a Chrome TLS fingerprint, aiohttp streaming, WebView2 GUI and a headless CLI. Windows, Python 3.10+, MIT.
+An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.
 
-[Original Repository](https://github.com/LeyckerS/moondownloader) | [Source: Github](https://github.com/LeyckerS/moondownloader)
+[Original Repository](https://github.com/coollabsio/coolify) | [Source: Github](https://github.com/coollabsio/coolify)
 
-### DavidHDev/react-bits
+### john-smilga/react-projects
+**Source:** Github | **Difficulty:** Beginner
+**Tech Stack:** CSS, beginner-project, javascript, react, react-hooks
+
+23 React projects for practicing hooks, forms, context and routing, each with starter and finished code.
+
+[Original Repository](https://github.com/john-smilga/react-projects) | [Source: Github](https://github.com/john-smilga/react-projects)
+
+### reactive-resume/reactive-resume
 **Source:** Github | **Difficulty:** Intermediate
-**Tech Stack:** JavaScript, 3d, animations, component-library, components
+**Tech Stack:** TypeScript, agent-skills, ai, dsh-plugin, hacktoberfest
 
-The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.
+A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!
 
-[Original Repository](https://github.com/DavidHDev/react-bits) | [Source: Github](https://github.com/DavidHDev/react-bits)
+[Original Repository](https://github.com/reactive-resume/reactive-resume) | [Source: Github](https://github.com/reactive-resume/reactive-resume)
+
+### john-smilga/javascript-basic-projects
+**Source:** Github | **Difficulty:** Beginner
+**Tech Stack:** CSS, beginner-project, css, dom, html
+
+29 vanilla JavaScript projects for beginners, with starter code, finished code and live demos.
+
+[Original Repository](https://github.com/john-smilga/javascript-basic-projects) | [Source: Github](https://github.com/john-smilga/javascript-basic-projects)
+
+### AkoWu101/flutter_starter_kit
+**Source:** Github | **Difficulty:** Beginner
+**Tech Stack:** Dart, android, flutter, flutter-bloc, flutter-demo
+
+A starter kit for beginner learns with Bloc pattern, RxDart, sqflite, Fluro and Dio to architect a flutter project. This starter kit build an App Store app as a example
+
+[Original Repository](https://github.com/AkoWu101/flutter_starter_kit) | [Source: Github](https://github.com/AkoWu101/flutter_starter_kit)
+
+### fossasia/arnstack
+**Source:** Github | **Difficulty:** Beginner
+**Tech Stack:** JavaScript, agent-skills, ai-agents, antigravity, claude-code
+
+Portable software engineering system for coding agents: curated skills, phased multi-agent orchestration, private project learning. Works with Codex, Claude Code and Antigravity.
+
+[Original Repository](https://github.com/fossasia/arnstack) | [Source: Github](https://github.com/fossasia/arnstack)
+
+### coffee-and-fun/google-profanity-words
+**Source:** Github | **Difficulty:** Intermediate
+**Tech Stack:** JavaScript, google, profanity, profanity-detection, profanityfilter
+
+Full list of bad words and top swear words banned by Google. 
+
+[Original Repository](https://github.com/coffee-and-fun/google-profanity-words) | [Source: Github](https://github.com/coffee-and-fun/google-profanity-words)
+
+### Yink/Amadeus
+**Source:** Github | **Difficulty:** Intermediate
+**Tech Stack:** Java, steins-gate, steinsgate
+
+A side project that aims to replicate the Amadeus App shown in Steins;Gate 0.
+
+[Original Repository](https://github.com/Yink/Amadeus) | [Source: Github](https://github.com/Yink/Amadeus)
+
+### triplea-game/triplea
+**Source:** Github | **Difficulty:** Intermediate
+**Tech Stack:** Java, free, game, good-first-issue, opensource
+
+TripleA is a turn based strategy game and board game engine, similar to Axis & Allies or Risk.
+
+[Original Repository](https://github.com/triplea-game/triplea) | [Source: Github](https://github.com/triplea-game/triplea)
+
+### romeojeremiah/javascript-projects-for-beginners
+**Source:** Github | **Difficulty:** Beginner
+**Tech Stack:** CSS, JavaScript
+
+Repository for all (future) 100+ JavaScript projects for beginners created on JSBeginners.com.
+
+[Original Repository](https://github.com/romeojeremiah/javascript-projects-for-beginners) | [Source: Github](https://github.com/romeojeremiah/javascript-projects-for-beginners)
+
+### square/java-code-styles
+**Source:** Github | **Difficulty:** Intermediate
+**Tech Stack:** Shell, Java
+
+IntelliJ IDEA code style settings for Square's Java and Android projects.
+
+[Original Repository](https://github.com/square/java-code-styles) | [Source: Github](https://github.com/square/java-code-styles)
+
+### nprapps/app-template
+**Source:** Github | **Difficulty:** Intermediate
+**Tech Stack:** JavaScript
+
+The NPR visuals team's opinionated project template for client-side apps.
+
+[Original Repository](https://github.com/nprapps/app-template) | [Source: Github](https://github.com/nprapps/app-template)
+
+### calcom/cal.diy
+**Source:** Github | **Difficulty:** Intermediate
+**Tech Stack:** TypeScript, next-auth, nextjs, open-source, postgresql
+
+Scheduling infrastructure for absolutely everyone.
+
+[Original Repository](https://github.com/calcom/cal.diy) | [Source: Github](https://github.com/calcom/cal.diy)
+
+### MLH/mlh-hackathon-nodejs-starter
+**Source:** Github | **Difficulty:** Beginner
+**Tech Stack:** HTML, hackathon-starter, hackathons, nodejs
+
+Hackathon starter project for Node.js applications
+
+[Original Repository](https://github.com/MLH/mlh-hackathon-nodejs-starter) | [Source: Github](https://github.com/MLH/mlh-hackathon-nodejs-starter)
+
+
+## C#
+
+### f/prompts.chat
+**Source:** Github | **Difficulty:** Advanced
+**Tech Stack:** MDX, ai, artificial-intelligence, awesome-list, chatgpt
+
+f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
+
+[Original Repository](https://github.com/f/prompts.chat) | [Source: Github](https://github.com/f/prompts.chat)
+
+### MichaelCade/90DaysOfDevOps
+**Source:** Github | **Difficulty:** Beginner
+**Tech Stack:** Shell, ansible, backup, containers, devops
+
+This repository started out as a learning in public project for myself and has now become a structured learning map for many in the community. We have 3 years under our belt covering all things DevOps, including Principles, Processes, Tooling and Use Cases surrounding this vast topic. 
+
+[Original Repository](https://github.com/MichaelCade/90DaysOfDevOps) | [Source: Github](https://github.com/MichaelCade/90DaysOfDevOps)
+
+### Syknapse/Contribute-To-This-Project
+**Source:** Github | **Difficulty:** Beginner
+**Tech Stack:** JavaScript, beginners, community, contributions, contributions-welcome
+
+This project is waiting for your contribution. If you have never contributed code on GitHub before, this is the project to get you started.
+
+[Original Repository](https://github.com/Syknapse/Contribute-To-This-Project) | [Source: Github](https://github.com/Syknapse/Contribute-To-This-Project)
+
+### Unity-Technologies/ml-agents
+**Source:** Github | **Difficulty:** Advanced
+**Tech Stack:** C#, deep-learning, deep-reinforcement-learning, machine-learning, neural-networks
+
+The Unity Machine Learning Agents Toolkit (ML-Agents) is an open-source project that enables games and simulations to serve as environments for training intelligent agents using deep reinforcement learning and imitation learning.
+
+[Original Repository](https://github.com/Unity-Technologies/ml-agents) | [Source: Github](https://github.com/Unity-Technologies/ml-agents)
+
+### freeCodeCamp/freeCodeCamp
+**Source:** Github | **Difficulty:** Intermediate
+**Tech Stack:** TypeScript, careers, certification, community, curriculum
+
+freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.
+
+[Original Repository](https://github.com/freeCodeCamp/freeCodeCamp) | [Source: Github](https://github.com/freeCodeCamp/freeCodeCamp)
+
+### up-for-grabs/up-for-grabs.net
+**Source:** Github | **Difficulty:** Intermediate
+**Tech Stack:** JavaScript, good-first-issue, help-wanted, javascript, ruby
+
+This is a list of projects which have curated tasks specifically for new contributors. These issues are a great way to get started with a project, or to help share the load of working on open source projects. Jump in!
+
+[Original Repository](https://github.com/up-for-grabs/up-for-grabs.net) | [Source: Github](https://github.com/up-for-grabs/up-for-grabs.net)
+
+### joaomatossilva/DateTimeExtensions
+**Source:** Github | **Difficulty:** Intermediate
+**Tech Stack:** C#, datetime, good-first-issue
+
+This project is a merge of several common DateTime operations on the form of  extensions to System.DateTime, including natural date difference text (precise and human rounded), holidays and working days calculations on several culture locales.
+
+[Original Repository](https://github.com/joaomatossilva/DateTimeExtensions) | [Source: Github](https://github.com/joaomatossilva/DateTimeExtensions)
+
+### EddieHubCommunity/good-first-issue-finder
+**Source:** Github | **Difficulty:** Intermediate
+**Tech Stack:** Svelte, hacktoberfest, svelte, sveltekit, tailwind
+
+Issue-Crawler for GitHub based on Sveltekit
+
+[Original Repository](https://github.com/EddieHubCommunity/good-first-issue-finder) | [Source: Github](https://github.com/EddieHubCommunity/good-first-issue-finder)
+
+### Tell HN: Travis CI shutting down by July 2027
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+I&#x27;ve been using Travis CI for a while now. Yesterday I got this notification:<p>Dear Customer,<p>First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI&#x2F;CD solutions.<p>The c...
+
+[Original Post](https://news.ycombinator.com/item?id=51150413) | [Source: Hackernews](https://news.ycombinator.com/item?id=51150413)
+
+### Tell HN: Everyone is building something and no one is using anything
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+We have a serious supply and demand problem in software right now. There are thousands of amazing non &quot;fire and forget slop&quot; projects being released every single day but no one is actually installing and using any of it.<p>Every person that is part of a niche community or used to be the au...
+
+[Original Post](https://news.ycombinator.com/item?id=51061881) | [Source: Hackernews](https://news.ycombinator.com/item?id=51061881)
+
+### Is your son an open source AI hacker?
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+<a href="https:&#x2F;&#x2F;gwern.net&#x2F;doc&#x2F;cs&#x2F;security&#x2F;2001-12-02-treginaldgibbons-isyoursonacomputerhacker.html" rel="nofollow">https:&#x2F;&#x2F;gwern.net&#x2F;doc&#x2F;cs&#x2F;security&#x2F;2001-12-02-treginaldgibbon...</a>
+
+[Original Post](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html) | [Source: Hackernews](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html)
+
+### Dolly Parton's Imagination Library
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+With today&#x27;s news, I thought I&#x27;d share this great program:<p>“When I was growing up in the hills of East Tennessee, I knew my dreams would come true. I know there are children in your community with their own dreams. They dream of becoming a doctor or an inventor or a minister. Who knows, ...
+
+[Original Post](https://imaginationlibrary.com/) | [Source: Hackernews](https://imaginationlibrary.com/)
+
+### Show HN: Jido 2.0, Elixir Agent Framework
+**Source:** Hackernews | **Difficulty:** Advanced
+**Tech Stack:** ReAct
+
+Hi HN!<p>I&#x27;m the author of an Elixir Agent Framework called Jido. We reached our 2.0 release this week, shipping a production-hardened framework to build, manage and run Agents on the BEAM.<p>Jido now supports a host of Agentic features, including:<p>- Tool Calling and Agent Skills
+- Comprehens...
+
+[Original Post](https://jido.run/blog/jido-2-0-is-here) | [Source: Hackernews](https://jido.run/blog/jido-2-0-is-here)
+
+### Show HN: 22 GB of Hacker News in SQLite
+**Source:** Hackernews | **Difficulty:** Intermediate
+**Tech Stack:** Go, sqlite
+
+Community, All the HN belong to you. This is an archive of hacker news that fits in your browser. When I made HN Made of Primes I realized I could probably do this offline sqlite&#x2F;wasm thing with the whole GBs of archive. The whole dataset. So I tried it, and this is it. Have Hacker News on your...
+
+[Original Post](https://hackerbook.dosaygo.com) | [Source: Hackernews](https://hackerbook.dosaygo.com)
+
+### Show HN: OK-Robot: open, modular home robot framework for pick-and-drop anywhere
+**Source:** Hackernews | **Difficulty:** Beginner
+
+Hi all, excited to share our latest work, OK-Robot, which is an open and modular framework to perform navigation and manipulation with a robot assistant in practically any homes without having to teach the robot anything new! You can simply unbox the target robot, install OK-Robot, give it a &quot;s...
+
+[Original Post](https://ok-robot.github.io/) | [Source: Hackernews](https://ok-robot.github.io/)
+
+### Ask HN: Those making $0/month or less on side projects – Show and tell
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+Not sure about anyone else, but I enjoy seeing the posts on side projects making money. Often while reading all of the comments I find new products or services I want, so I buy them and contribute further to that hustle&#x27;s success. But for every hacker making $100 or more per month with their id...
+
+[Original Post](https://news.ycombinator.com/item?id=34547265) | [Source: Hackernews](https://news.ycombinator.com/item?id=34547265)
+
+### Ask HN: My company wants my side project. What can I do?
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+Hello everyone,<p>I created product on the side as a side project in my own time and it has become a huge hit in the community to a point where my employers wants me to transfer the code-base over. The company does OSS and my side-project is also Open-Source.<p>I&#x27;ve developed it on my own time ...
+
+[Original Post](https://news.ycombinator.com/item?id=21786111) | [Source: Hackernews](https://news.ycombinator.com/item?id=21786111)
+
+### Proposition HN: I will pay $8000 for you to build your side-project/MVP
+**Source:** Hackernews | **Difficulty:** Intermediate
+**Tech Stack:** go
+
+<i>Premise 1:</i><p>Investors/Incubators over-estimate their ability to pick good ideas/startups.<p><i>Premise 2:</i><p>An MVP built by a lone, but talented techie is almost as likely to turn into something 'successful' as a startup on angellist that has: 4 founders, 9 advisors, 13 press releases, 6...
+
+[Original Post](https://news.ycombinator.com/item?id=5037694) | [Source: Hackernews](https://news.ycombinator.com/item?id=5037694)
+
+### open-source-ideas/ideas
+**Source:** Github | **Difficulty:** Intermediate
+**Tech Stack:** community, hacktoberfest, ideas, open-source, open-source-community
+
+💡 Looking for inspiration for your next open source project? Or perhaps you've got a brilliant idea you can't wait to share with others? Open Source Ideas is a community built specifically for this! 👋
+
+[Original Repository](https://github.com/open-source-ideas/ideas) | [Source: Github](https://github.com/open-source-ideas/ideas)
+
+### justinwasilenko/Unity-Style-Guide
+**Source:** Github | **Difficulty:** Intermediate
+
+This article contains ideas for setting up a projects structure and naming convention for scripts and assets in Unity
+
+[Original Repository](https://github.com/justinwasilenko/Unity-Style-Guide) | [Source: Github](https://github.com/justinwasilenko/Unity-Style-Guide)
+
+
+## Productivity
+
+### erkamyaman/sleepytoken
+**Source:** Github | **Difficulty:** Advanced
+**Tech Stack:** Rust, ai, ai-agents, automation, claude-code
+
+Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
+
+[Original Repository](https://github.com/erkamyaman/sleepytoken) | [Source: Github](https://github.com/erkamyaman/sleepytoken)
+
+### croffasia/itsaplan
+**Source:** Github | **Difficulty:** Intermediate
+**Tech Stack:** TypeScript, agentic, agile, ai-agents, bug-reporting
+
+⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Project management and issue tracking where teams and AI agents work side by side to plan and ship products.
+
+[Original Repository](https://github.com/croffasia/itsaplan) | [Source: Github](https://github.com/croffasia/itsaplan)
 
 ### iib0011/omni-tools
 **Source:** Github | **Difficulty:** Intermediate
@@ -2227,199 +2175,141 @@ Self-hosted collection of powerful web-based tools for everyday tasks. No ads, n
 
 [Original Repository](https://github.com/iib0011/omni-tools) | [Source: Github](https://github.com/iib0011/omni-tools)
 
-### deepakkumar55/ULTIMATE-JAVASCRIPT-PROJECT
+### toeverything/AFFiNE
 **Source:** Github | **Difficulty:** Intermediate
-**Tech Stack:** JavaScript, collaborate, communityexchange, css, expressjs
+**Tech Stack:** TypeScript, app, crdt, editor, electron
 
-A comprehensive list of 500 JavaScript project ideas for developers of all skill levels. Open-source and community-driven.
+There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. 
 
-[Original Repository](https://github.com/deepakkumar55/ULTIMATE-JAVASCRIPT-PROJECT) | [Source: Github](https://github.com/deepakkumar55/ULTIMATE-JAVASCRIPT-PROJECT)
+[Original Repository](https://github.com/toeverything/AFFiNE) | [Source: Github](https://github.com/toeverything/AFFiNE)
 
-### devoxx/DevoxxGenieIDEAPlugin
-**Source:** Github | **Difficulty:** Advanced
-**Tech Stack:** Java, anthropic, azure-ai, chatgpt, chatgpt-api
-
-DevoxxGenie is an agentic plugin for IntelliJ IDEA that uses local LLM's (Ollama, LMStudio, GPT4All, Jan and Llama.cpp) and Cloud based LLMs to help review, test, explain your project code. Latest version now also supports Spec Driven Development with CLI Runners.
-
-[Original Repository](https://github.com/devoxx/DevoxxGenieIDEAPlugin) | [Source: Github](https://github.com/devoxx/DevoxxGenieIDEAPlugin)
-
-### HeyPuter/puter
-**Source:** Github | **Difficulty:** Advanced
-**Tech Stack:** TypeScript, cloud, cloud-os, cloud-storage, desktop
-
-🌐 The Internet Computer! Free, Open-Source, and Self-Hostable.
-
-[Original Repository](https://github.com/HeyPuter/puter) | [Source: Github](https://github.com/HeyPuter/puter)
-
-### ianshulx/React-projects-for-beginners
-**Source:** Github | **Difficulty:** Beginner
-**Tech Stack:** JavaScript, beginner, beginner-friendly, beginner-project, contribution
-
-Are you a beginner eager to enhance your React JS skills? Look no further! This repository is the perfect platform for you to dive into the world of React development and contribute to open source during Hacktoberfest. @Hacktoberfest @ReactJS
-
-[Original Repository](https://github.com/ianshulx/React-projects-for-beginners) | [Source: Github](https://github.com/ianshulx/React-projects-for-beginners)
-
-
-## C#
-
-### Dolly Parton's Imagination Library
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-With today&#x27;s news, I thought I&#x27;d share this great program:<p>“When I was growing up in the hills of East Tennessee, I knew my dreams would come true. I know there are children in your community with their own dreams. They dream of becoming a doctor or an inventor or a minister. Who knows, ...
-
-[Original Post](https://imaginationlibrary.com/) | [Source: Hackernews](https://imaginationlibrary.com/)
-
-### Ask HN: What are your favorite low-coding apps / tools as a developer?
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-Since low-coding is super trendy these days, I was wondering if there are actually useful apps not only for non-devs but also for lazy-devs?<p>I tried couple of no-code apps, but found them inflexible –not really giving you the opportunity to dive-in and customize.
-
-[Original Post](https://news.ycombinator.com/item?id=22786853) | [Source: Hackernews](https://news.ycombinator.com/item?id=22786853)
-
-### Unity's Open-Source Double Standard: The Ban of VLC
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://mfkl.github.io/2024/01/10/unity-double-oss-standards.html) | [Source: Hackernews](https://mfkl.github.io/2024/01/10/unity-double-oss-standards.html)
-
-### Valve is a wonderful upstream contributor to Linux and the open-source community
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://www.phoronix.com/news/Valve-Upstream-Everything-OSS) | [Source: Hackernews](https://www.phoronix.com/news/Valve-Upstream-Everything-OSS)
-
-### Unity’s new pricing: A wake-up call on the importance of open source
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://ramatak.com/2023/09/15/unitys-new-pricing-a-wake-up-call-on-the-importance-of-open-source-in-gaming/) | [Source: Hackernews](https://ramatak.com/2023/09/15/unitys-new-pricing-a-wake-up-call-on-the-importance-of-open-source-in-gaming/)
-
-### How a VC-funded company is undermining the open-source community
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://theoutline.com/post/1953/how-a-vc-funded-company-is-undermining-the-open-source-community) | [Source: Hackernews](https://theoutline.com/post/1953/how-a-vc-funded-company-is-undermining-the-open-source-community)
-
-### Show HN: Open Hunt – an open and community-run alternative to Product Hunt
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://www.openhunt.co) | [Source: Hackernews](https://www.openhunt.co)
-
-### Open Source .NET libraries that make your life easier
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](http://thomasvm.github.io/blog/2015/03/17/open-source-net-libraries-that-make-your-life-easier/) | [Source: Hackernews](http://thomasvm.github.io/blog/2015/03/17/open-source-net-libraries-that-make-your-life-easier/)
-
-### Microsoft takes .NET open source and cross-platform
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](http://news.microsoft.com/2014/11/12/microsoft-takes-net-open-source-and-cross-platform-adds-new-development-capabilities-with-visual-studio-2015-net-2015-and-visual-studio-online/) | [Source: Hackernews](http://news.microsoft.com/2014/11/12/microsoft-takes-net-open-source-and-cross-platform-adds-new-development-capabilities-with-visual-studio-2015-net-2015-and-visual-studio-online/)
-
-
-## Productivity
-
-### keshavsingh3197/hacktoberfest
-**Source:** Github | **Difficulty:** Beginner
-**Tech Stack:** Jupyter Notebook, dev, developer, digitalocean, first-contribution
-
-Submit Just 4 PRs to earn SWAGS and Tshirts🔥
-
-[Original Repository](https://github.com/keshavsingh3197/hacktoberfest) | [Source: Github](https://github.com/keshavsingh3197/hacktoberfest)
-
-### AlexTheAnalyst/PortfolioProjects
+### usememos/memos
 **Source:** Github | **Difficulty:** Intermediate
-**Tech Stack:** Jupyter Notebook
+**Tech Stack:** Go, docker, foss, go, markdown
 
+Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.
 
+[Original Repository](https://github.com/usememos/memos) | [Source: Github](https://github.com/usememos/memos)
 
-[Original Repository](https://github.com/AlexTheAnalyst/PortfolioProjects) | [Source: Github](https://github.com/AlexTheAnalyst/PortfolioProjects)
+### AppFlowy-IO/AppFlowy
+**Source:** Github | **Difficulty:** Intermediate
+**Tech Stack:** Dart, blog, confluence-alternative, content-management, content-services
 
-### Singapore’s National Library Board offers micropayments to build reading habits
+Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.
+
+[Original Repository](https://github.com/AppFlowy-IO/AppFlowy) | [Source: Github](https://github.com/AppFlowy-IO/AppFlowy)
+
+### miaowmiaow/fragmject
+**Source:** Github | **Difficulty:** Beginner
+**Tech Stack:** Kotlin, android, calendar, compose, jetpack-compose
+
+fragmject is a learning project prepared for Kotlin and Jetpack Compose. | fragmject 是一个为初学者准备的上手项目。 通过对 Kotlin 和 Compose 的系统运用，实现的一个功能完备符合主流市场标准 App。  fragmject 没有复杂的业务和多余的封装， 完全依照 Android Developer 官方的写法。 代码简单，内容全面，快速上手，对理解其他项目设计思想和封装技巧也很有帮助。
+
+[Original Repository](https://github.com/miaowmiaow/fragmject) | [Source: Github](https://github.com/miaowmiaow/fragmject)
+
+### siyuan-note/siyuan
+**Source:** Github | **Difficulty:** Intermediate
+**Tech Stack:** TypeScript, ai-agent, knowledge-base, local-first, markdown
+
+An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作
+
+[Original Repository](https://github.com/siyuan-note/siyuan) | [Source: Github](https://github.com/siyuan-note/siyuan)
+
+### MaggieAppleton/digital-gardeners
+**Source:** Github | **Difficulty:** Intermediate
+**Tech Stack:** JavaScript, digital-garden, digital-gardening, second-brain, wiki
+
+Resources, links, projects, and ideas for gardeners tending their digital notes on the public interwebs
+
+[Original Repository](https://github.com/MaggieAppleton/digital-gardeners) | [Source: Github](https://github.com/MaggieAppleton/digital-gardeners)
+
+### files-community/Files
+**Source:** Github | **Difficulty:** Intermediate
+**Tech Stack:** C#, alternatives, csharp, customization, developer-tools
+
+A modern file manager that helps users organize their files and folders.
+
+[Original Repository](https://github.com/files-community/Files) | [Source: Github](https://github.com/files-community/Files)
+
+### cirosantilli/china-dictatorship
+**Source:** Github | **Difficulty:** Advanced
+**Tech Stack:** HTML, 996, censorship, censorship-circumvention, china
+
+反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造中心六四事件法轮功 996.ICU709大抓捕巴拿马文件邓家贵低端人口西藏骚乱。Friends who live in China and have real name on account, please don't star this repo, or else the police might pay you a visit.  Home to the mega-FAQ,...
+
+[Original Repository](https://github.com/cirosantilli/china-dictatorship) | [Source: Github](https://github.com/cirosantilli/china-dictatorship)
+
+### opf/openproject
+**Source:** Github | **Difficulty:** Intermediate
+**Tech Stack:** Ruby, agile-development, angular, bcf, boards
+
+OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us...
+
+[Original Repository](https://github.com/opf/openproject) | [Source: Github](https://github.com/opf/openproject)
+
+### freeplane/freeplane
+**Source:** Github | **Difficulty:** Intermediate
+**Tech Stack:** Java, groovy-scripts, java, knowledge-management, latex
+
+Application for Mind Mapping, Knowledge Management, Project Management. Develop, organize and communicate your ideas and knowledge in the most effective way.
+
+[Original Repository](https://github.com/freeplane/freeplane) | [Source: Github](https://github.com/freeplane/freeplane)
+
+### rtk-ai/rtk
+**Source:** Github | **Difficulty:** Advanced
+**Tech Stack:** Rust, agentic-coding, ai-coding, anthropic, claude-code
+
+CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies
+
+[Original Repository](https://github.com/rtk-ai/rtk) | [Source: Github](https://github.com/rtk-ai/rtk)
+
+### timqian/sideproject.guide
+**Source:** Github | **Difficulty:** Intermediate
+**Tech Stack:** JavaScript, guide, guidelines, sideproject
+
+Notes on how to build side projects
+
+[Original Repository](https://github.com/timqian/sideproject.guide) | [Source: Github](https://github.com/timqian/sideproject.guide)
+
+### Show HN: Subvocal – Talk to your computer without making noise
+**Source:** Hackernews | **Difficulty:** Intermediate
+**Tech Stack:** go
+
+Hi HN, we&#x27;re Aarush and Arnav from The Subvocal Company (YC F26) (<a href="https:&#x2F;&#x2F;subvocal.company&#x2F;">https:&#x2F;&#x2F;subvocal.company&#x2F;</a>). We’re building smart glasses that let you talk to your computer without talking out loud. You can mouth words silently and discreet...
+
+[Original Post](https://news.ycombinator.com/item?id=50340088) | [Source: Hackernews](https://news.ycombinator.com/item?id=50340088)
+
+### Show HN: Wealthfolio 2.0- Open source investment tracker. Now Mobile and Docker
+**Source:** Hackernews | **Difficulty:** Intermediate
+**Tech Stack:** Docker
+
+Hi HN, creator of Wealthfolio here.<p>A year ago, I posted the first version. Since then, the app has matured significantly with two major updates:<p>1. Multi-platform Support: 
+Now available on Mobile (iOS), Desktop (macOS, Windows, Linux), and as a Self-hosted Docker image.
+(Android coming soon).<...
+
+[Original Post](https://wealthfolio.app/?v=2.0) | [Source: Hackernews](https://wealthfolio.app/?v=2.0)
+
+### Show HN: I built an app to stop me doomscrolling by touching grass
 **Source:** Hackernews | **Difficulty:** Intermediate
 
+i wanted to change the habit of reaching for my phone in the morning and doomscrolling away an hour so i built an app to help me. now i have to literally touch grass before accessing my most distracting apps<p>the app is built in swiftui, uses the screen time apis provided by apple and google vision...
 
+[Original Post](https://touchgrass.now/) | [Source: Hackernews](https://touchgrass.now/)
 
-[Original Post](https://www.gadgetreview.com/singapore-is-paying-people-to-put-down-their-phones-and-read-books) | [Source: Hackernews](https://www.gadgetreview.com/singapore-is-paying-people-to-put-down-their-phones-and-read-books)
+### Show HN: TeaTime – distributed book library powered by SQLite, IPFS and GitHub
+**Source:** Hackernews | **Difficulty:** Advanced
+**Tech Stack:** SQLite
 
-### As a developer, my most important tools are a pen and a notebook
-**Source:** Hackernews | **Difficulty:** Intermediate
+Recently there seem to be a surge in SQLite related projects. TeaTime is riding that wave...<p>A couple of years ago I was intrigued by phiresky&#x27;s post[0] about querying SQLite over HTTP. It made me think that if anyone can publish a database using GitHub Pages, I could probably build a fronten...
 
+[Original Post](https://github.com/bjesus/teatime) | [Source: Hackernews](https://github.com/bjesus/teatime)
 
+### Show HN: Wealthfolio: Private, open-source investment tracker
+**Source:** Hackernews | **Difficulty:** Beginner
 
-[Original Post](https://hamatti.org/posts/as-a-developer-my-most-important-tools-are-a-pen-and-a-notebook/) | [Source: Hackernews](https://hamatti.org/posts/as-a-developer-my-most-important-tools-are-a-pen-and-a-notebook/)
+Thank you for your comments, just some context:<p>- The app is a simple desktop application that works on macOS, Windows, and Ubuntu.<p>- I developed this app for my own needs. Getting tired of SaaS app subscriptions and privacy concerns.<p>- For now, the activities are logged manually or imported f...
 
-### FindMyCat – Open-Source Pet Tracker
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://www.findmycat.io/) | [Source: Hackernews](https://www.findmycat.io/)
-
-### We reduced the cost of building Mastodon at Twitter-scale by 100x
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://blog.redplanetlabs.com/2023/08/15/how-we-reduced-the-cost-of-building-twitter-at-twitter-scale-by-100x/) | [Source: Hackernews](https://blog.redplanetlabs.com/2023/08/15/how-we-reduced-the-cost-of-building-twitter-at-twitter-scale-by-100x/)
-
-### Facebook Censored Me For Mentioning Open-Source Social Network Mastodon
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://changelog.complete.org/archives/10285-facebook-censored-me-for-mentioning-open-source-social-network-mastodon) | [Source: Hackernews](https://changelog.complete.org/archives/10285-facebook-censored-me-for-mentioning-open-source-social-network-mastodon)
-
-### Linux Productivity Tools (2019) [pdf]
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://www.usenix.org/sites/default/files/conference/protected-files/lisa19_maheshwari.pdf) | [Source: Hackernews](https://www.usenix.org/sites/default/files/conference/protected-files/lisa19_maheshwari.pdf)
-
-### Nototo – Build a unified mental map of notes
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://www.nototo.app/) | [Source: Hackernews](https://www.nototo.app/)
-
-### I've been building a Markdown note-taking app for 3 years
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://blog.inkdrop.info/introducing-inkdrop-4-9d0c63de16d2) | [Source: Hackernews](https://blog.inkdrop.info/introducing-inkdrop-4-9d0c63de16d2)
-
-### Joplin – A note-taking and to-do app with builds for desktop, mobile, terminal
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://github.com/laurent22/joplin/) | [Source: Hackernews](https://github.com/laurent22/joplin/)
-
-### Mozilla launches voice search, file-sharing and note-taking tools for Firefox
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://techcrunch.com/2017/08/01/mozilla-launches-experimental-voice-search-file-sharing-and-note-taking-tools-for-firefox/) | [Source: Hackernews](https://techcrunch.com/2017/08/01/mozilla-launches-experimental-voice-search-file-sharing-and-note-taking-tools-for-firefox/)
-
-### Show HN: Automatic weekly meal planner, also plans your leftovers
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](http://www.eatthismuch.com) | [Source: Hackernews](http://www.eatthismuch.com)
+[Original Post](https://wealthfolio.app) | [Source: Hackernews](https://wealthfolio.app)
 
 
 ## Education
@@ -2432,13 +2322,13 @@ DevOps Real World Projects for Aspiring DevOps Engineers [Beginner to Advanced]
 
 [Original Repository](https://github.com/techiescamp/devops-projects) | [Source: Github](https://github.com/techiescamp/devops-projects)
 
-### aquadzn/learn-x-by-doing-y
+### mazipan/hello-open-source
 **Source:** Github | **Difficulty:** Beginner
-**Tech Stack:** Python, algolia, awesome-list, begineer, learning
+**Tech Stack:** JavaScript, beginner-project, git-tutorial, open-source
 
-🛠️ Learn a technology X by doing a project  - Search engine of project-based learning
+🖐️ A repository to learn about open source code contributions flow
 
-[Original Repository](https://github.com/aquadzn/learn-x-by-doing-y) | [Source: Github](https://github.com/aquadzn/learn-x-by-doing-y)
+[Original Repository](https://github.com/mazipan/hello-open-source) | [Source: Github](https://github.com/mazipan/hello-open-source)
 
 ### techarkit/shell-scripting-tutorial
 **Source:** Github | **Difficulty:** Beginner
@@ -2448,21 +2338,13 @@ A complete begineers guide to learn shell scripting from scratch which includes 
 
 [Original Repository](https://github.com/techarkit/shell-scripting-tutorial) | [Source: Github](https://github.com/techarkit/shell-scripting-tutorial)
 
-### mmistakes/minimal-mistakes
-**Source:** Github | **Difficulty:** Intermediate
-**Tech Stack:** HTML, algolia, algolia-search, github-pages, jekyll
-
-:triangular_ruler: Jekyll theme for building a personal site, blog, project documentation, or portfolio.
-
-[Original Repository](https://github.com/mmistakes/minimal-mistakes) | [Source: Github](https://github.com/mmistakes/minimal-mistakes)
-
-### MaliosDark/wifi-3d-fusion
+### rishabh-bansal/GitStart
 **Source:** Github | **Difficulty:** Beginner
-**Tech Stack:** Python
+**Tech Stack:** JavaScript, awesome, awesome-list, beginner-friendly, beginners
 
-WiFi-3D-Fusion is an open-source research project that leverages WiFi CSI signals and deep learning to estimate 3D human pose, fusing wireless sensing with computer vision techniques for next-generation spatial awareness.
+Make your first GitHub pull request. A free, beginner-friendly Git tutorial and contribution practice project.
 
-[Original Repository](https://github.com/MaliosDark/wifi-3d-fusion) | [Source: Github](https://github.com/MaliosDark/wifi-3d-fusion)
+[Original Repository](https://github.com/rishabh-bansal/GitStart) | [Source: Github](https://github.com/rishabh-bansal/GitStart)
 
 ### h0mbre/Learning-C
 **Source:** Github | **Difficulty:** Beginner
@@ -2471,61 +2353,6 @@ WiFi-3D-Fusion is an open-source research project that leverages WiFi CSI signal
 A series of mini-projects used to learn C for beginners
 
 [Original Repository](https://github.com/h0mbre/Learning-C) | [Source: Github](https://github.com/h0mbre/Learning-C)
-
-### kyclark/tiny_python_projects
-**Source:** Github | **Difficulty:** Beginner
-**Tech Stack:** Python
-
-Code for Tiny Python Projects (Manning, 2020, ISBN 1617297518). Learning Python through test-driven development of games and puzzles.
-
-[Original Repository](https://github.com/kyclark/tiny_python_projects) | [Source: Github](https://github.com/kyclark/tiny_python_projects)
-
-### deependersingla/deep_trader
-**Source:** Github | **Difficulty:** Beginner
-**Tech Stack:** Python
-
-This project uses reinforcement learning on stock market and agent tries to learn trading. The goal is to check if the agent can learn to read tape. The project is dedicated to hero in life great Jesse Livermore. 
-
-[Original Repository](https://github.com/deependersingla/deep_trader) | [Source: Github](https://github.com/deependersingla/deep_trader)
-
-### karpathy/neuraltalk
-**Source:** Github | **Difficulty:** Beginner
-**Tech Stack:** Python
-
-NeuralTalk is a Python+numpy project for learning Multimodal Recurrent Neural Networks that describe images with sentences.
-
-[Original Repository](https://github.com/karpathy/neuraltalk) | [Source: Github](https://github.com/karpathy/neuraltalk)
-
-### Mrinank-Bhowmick/python-beginner-projects
-**Source:** Github | **Difficulty:** Beginner
-**Tech Stack:** Python, awesome-list, beginner-friendly, beginner-project, beginner-python
-
-Temporarily under update
-
-[Original Repository](https://github.com/Mrinank-Bhowmick/python-beginner-projects) | [Source: Github](https://github.com/Mrinank-Bhowmick/python-beginner-projects)
-
-### tesseract-ocr/tesseract
-**Source:** Github | **Difficulty:** Beginner
-**Tech Stack:** C++, hacktoberfest, lstm, machine-learning, ocr
-
-Tesseract Open Source OCR Engine (main repository)
-
-[Original Repository](https://github.com/tesseract-ocr/tesseract) | [Source: Github](https://github.com/tesseract-ocr/tesseract)
-
-### opencv/opencv
-**Source:** Github | **Difficulty:** Advanced
-**Tech Stack:** C++, c-plus-plus, computer-vision, deep-learning, image-processing
-
-Open Source Computer Vision Library
-
-[Original Repository](https://github.com/opencv/opencv) | [Source: Github](https://github.com/opencv/opencv)
-
-### Show HN: I built an AI that turns GitHub codebases into easy tutorials
-**Source:** Hackernews | **Difficulty:** Beginner
-
-<a href="https:&#x2F;&#x2F;the-pocket.github.io&#x2F;Tutorial-Codebase-Knowledge&#x2F;" rel="nofollow">https:&#x2F;&#x2F;the-pocket.github.io&#x2F;Tutorial-Codebase-Knowledge&#x2F;</a>
-
-[Original Post](https://github.com/The-Pocket/Tutorial-Codebase-Knowledge) | [Source: Hackernews](https://github.com/The-Pocket/Tutorial-Codebase-Knowledge)
 
 ### Show HN: Bayleaf – Building a low-profile wireless split keyboard
 **Source:** Hackernews | **Difficulty:** Beginner
@@ -2540,6 +2367,14 @@ Hey HN,<p>I built a wireless, split, ultra-low profile keyboard from scratch cal
 Hey everyone.<p>For those who remember, Yahoo Pipes was a tool to mashup RSS feeds back in the good ole&#x27; days. :)<p>I really loved that tool, but of course, it was shut down.<p>Since then I know there&#x27;s been a few tools and attempts at bringing it back.<p>I always wanted to create Yahoo Pi...
 
 [Original Post](https://www.mashups.io) | [Source: Hackernews](https://www.mashups.io)
+
+### andreabergia/rjvm
+**Source:** Github | **Difficulty:** Beginner
+**Tech Stack:** Rust
+
+A tiny JVM written in Rust. Learning project
+
+[Original Repository](https://github.com/andreabergia/rjvm) | [Source: Github](https://github.com/andreabergia/rjvm)
 
 ### Ask HN: Books that teach programming by building a series of small projects?
 **Source:** Hackernews | **Difficulty:** Beginner
@@ -2562,13 +2397,6 @@ With the quarantine being placed in effect in a lot of cities across the world, 
 
 [Original Post](https://news.ycombinator.com/item?id=22648431) | [Source: Hackernews](https://news.ycombinator.com/item?id=22648431)
 
-### Ask HN: What simple tools or products are you most proud of making?
-**Source:** Hackernews | **Difficulty:** Beginner
-
-I&#x27;m thinking of tiny projects along the lines of single-function tools like domainr. But also game-changing ebooks, newsletters, courses.
-
-[Original Post](https://news.ycombinator.com/item?id=12957371) | [Source: Hackernews](https://news.ycombinator.com/item?id=12957371)
-
 ### danbev/learning-v8
 **Source:** Github | **Difficulty:** Beginner
 **Tech Stack:** C++
@@ -2576,6 +2404,224 @@ I&#x27;m thinking of tiny projects along the lines of single-function tools like
 Project for learning V8 internals
 
 [Original Repository](https://github.com/danbev/learning-v8) | [Source: Github](https://github.com/danbev/learning-v8)
+
+### fnplus/community-project-ideas
+**Source:** Github | **Difficulty:** Beginner
+**Tech Stack:** catalog, community, project-ideas
+
+Catalog of all the ideas/tutorials for project based learning!
+
+[Original Repository](https://github.com/fnplus/community-project-ideas) | [Source: Github](https://github.com/fnplus/community-project-ideas)
+
+### firstcontributions/first-contributions
+**Source:** Github | **Difficulty:** Beginner
+**Tech Stack:** beginner, beginner-friendly, contribute, contribution, contributions-welcome
+
+🚀✨ Help beginners to contribute to open source projects
+
+[Original Repository](https://github.com/firstcontributions/first-contributions) | [Source: Github](https://github.com/firstcontributions/first-contributions)
+
+### C-BJ/awesome-zig
+**Source:** Github | **Difficulty:** Beginner
+**Tech Stack:** awesome, awesome-list, zig, zig-library, zig-package
+
+📜Zig Learning Guide & Project Lists
+
+[Original Repository](https://github.com/C-BJ/awesome-zig) | [Source: Github](https://github.com/C-BJ/awesome-zig)
+
+### Sebastian Raschka's from-scratch video course on building reasoning models
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+
+
+[Original Post](https://magazine.sebastianraschka.com/p/building-reasoning-models) | [Source: Hackernews](https://magazine.sebastianraschka.com/p/building-reasoning-models)
+
+### Project Genie: Experimenting with infinite, interactive worlds
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+
+
+[Original Post](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/project-genie/) | [Source: Hackernews](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/project-genie/)
+
+### Fastplotlib: GPU-accelerated, fast, and interactive plotting library
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+
+
+[Original Post](https://medium.com/@caitlin9165/fastplotlib-driving-scientific-discovery-through-data-visualization-418f8bff094c) | [Source: Hackernews](https://medium.com/@caitlin9165/fastplotlib-driving-scientific-discovery-through-data-visualization-418f8bff094c)
+
+### I created an open-source Hardware Hacking Wiki – with tutorials for beginners
+**Source:** Hackernews | **Difficulty:** Beginner
+
+
+
+[Original Post](https://www.hardbreak.wiki) | [Source: Hackernews](https://www.hardbreak.wiki)
+
+### Show HN: Svelvet – A component library for building interactive flow diagrams
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+
+
+[Original Post](https://svelvet.io/) | [Source: Hackernews](https://svelvet.io/)
+
+
+## AI Projects
+
+### heygen-com/hyperframes
+**Source:** Github | **Difficulty:** Intermediate
+**Tech Stack:** TypeScript, agent-skills, ai, ai-agents, ai-video
+
+Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.
+
+[Original Repository](https://github.com/heygen-com/hyperframes) | [Source: Github](https://github.com/heygen-com/hyperframes)
+
+### cheaper-inference/OmniRoute
+**Source:** Github | **Difficulty:** Advanced
+**Tech Stack:** TypeScript, a2a, ai-agents, ai-gateway, anthropic
+
+~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.
+
+[Original Repository](https://github.com/cheaper-inference/OmniRoute) | [Source: Github](https://github.com/cheaper-inference/OmniRoute)
+
+### karl-zylinski/karl2d
+**Source:** Github | **Difficulty:** Beginner
+**Tech Stack:** Odin, gamedev, odin, odin-lang, odin-programming-language
+
+Odin 2D game library. Beginner friendly and easy to modify. Not maintained, but still useful as a basis for your own project.
+
+[Original Repository](https://github.com/karl-zylinski/karl2d) | [Source: Github](https://github.com/karl-zylinski/karl2d)
+
+### nomic-ai/gpt4all
+**Source:** Github | **Difficulty:** Advanced
+**Tech Stack:** C++, ai-chat, llm-inference
+
+GPT4All: Run Local LLMs on Any Device. Open-source and available for commercial use.
+
+[Original Repository](https://github.com/nomic-ai/gpt4all) | [Source: Github](https://github.com/nomic-ai/gpt4all)
+
+### localsend/localsend
+**Source:** Github | **Difficulty:** Intermediate
+**Tech Stack:** Dart, dart, file-sharing, flutter, flutter-apps
+
+An open-source cross-platform alternative to AirDrop
+
+[Original Repository](https://github.com/localsend/localsend) | [Source: Github](https://github.com/localsend/localsend)
+
+### Dapp-Learning-DAO/Dapp-Learning
+**Source:** Github | **Difficulty:** Beginner
+**Tech Stack:** Solidity, blockchain, dapp, ethereum
+
+Dapp learning project for developers at all stages. Becoming and cultivating sovereign individuals. Nonprofit organization.
+
+[Original Repository](https://github.com/Dapp-Learning-DAO/Dapp-Learning) | [Source: Github](https://github.com/Dapp-Learning-DAO/Dapp-Learning)
+
+### nylo-core/nylo
+**Source:** Github | **Difficulty:** Intermediate
+**Tech Stack:** Dart, apps, boilerplate, dart, development
+
+Nylo is the fastest way to build your next Flutter mobile app. Streamline your projects with Nylo's opinionated approach to building Flutter apps. Develop your next idea  ⚡️
+
+[Original Repository](https://github.com/nylo-core/nylo) | [Source: Github](https://github.com/nylo-core/nylo)
+
+### juanfont/headscale
+**Source:** Github | **Difficulty:** Intermediate
+**Tech Stack:** Go, tailscale, tailscale-control-server, tailscale-server, wireguard
+
+An open source, self-hosted implementation of the Tailscale control server
+
+[Original Repository](https://github.com/juanfont/headscale) | [Source: Github](https://github.com/juanfont/headscale)
+
+### mmistakes/minimal-mistakes
+**Source:** Github | **Difficulty:** Intermediate
+**Tech Stack:** HTML, algolia, algolia-search, github-pages, jekyll
+
+:triangular_ruler: Jekyll theme for building a personal site, blog, project documentation, or portfolio.
+
+[Original Repository](https://github.com/mmistakes/minimal-mistakes) | [Source: Github](https://github.com/mmistakes/minimal-mistakes)
+
+### ai-builders-foundation/ai-builders-curriculum
+**Source:** Github | **Difficulty:** Beginner
+**Tech Stack:** TypeScript
+
+Open, vendor-neutral curriculum and hackathon starter kits for learning to build full-stack AI applications end-to-end. MIT-licensed. A project of the AI Builders Foundation (501c3).
+
+[Original Repository](https://github.com/ai-builders-foundation/ai-builders-curriculum) | [Source: Github](https://github.com/ai-builders-foundation/ai-builders-curriculum)
+
+### grumpydev/TinyIoC
+**Source:** Github | **Difficulty:** Beginner
+**Tech Stack:** C#
+
+An easy to use, hassle free, Inversion of Control Container for small projects, libraries and beginners alike.
+
+[Original Repository](https://github.com/grumpydev/TinyIoC) | [Source: Github](https://github.com/grumpydev/TinyIoC)
+
+### tw93/Mole
+**Source:** Github | **Difficulty:** Intermediate
+**Tech Stack:** Shell, analyzer, appcleaner, clean, cleaner
+
+🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.
+
+[Original Repository](https://github.com/tw93/Mole) | [Source: Github](https://github.com/tw93/Mole)
+
+### janhq/jan
+**Source:** Github | **Difficulty:** Advanced
+**Tech Stack:** Rust, chatgpt, gpt, llamacpp, llm
+
+Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.
+
+[Original Repository](https://github.com/janhq/jan) | [Source: Github](https://github.com/janhq/jan)
+
+### tesseract-ocr/tesseract
+**Source:** Github | **Difficulty:** Beginner
+**Tech Stack:** C++, hacktoberfest, lstm, machine-learning, ocr
+
+Tesseract Open Source OCR Engine (main repository)
+
+[Original Repository](https://github.com/tesseract-ocr/tesseract) | [Source: Github](https://github.com/tesseract-ocr/tesseract)
+
+### opencv/opencv
+**Source:** Github | **Difficulty:** Advanced
+**Tech Stack:** C++, c-plus-plus, computer-vision, deep-learning, image-processing
+
+Open Source Computer Vision Library
+
+[Original Repository](https://github.com/opencv/opencv) | [Source: Github](https://github.com/opencv/opencv)
+
+### Stewart Brand has died
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+<a href="https:&#x2F;&#x2F;unwall.app&#x2F;www.nytimes.com&#x2F;2027&#x2F;01&#x2F;01&#x2F;us&#x2F;stewart-brand-dead.html" rel="nofollow">https:&#x2F;&#x2F;unwall.app&#x2F;www.nytimes.com&#x2F;2027&#x2F;01&#x2F;01&#x2F;us&#x2F;stewart-bra...</a>, <a href="https:&#x2F;&#x2F;archive.ph&#x2F;U14RQ" rel...
+
+[Original Post](https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html) | [Source: Hackernews](https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html)
+
+### Ask HN: What tools are you using to avoid AI lock in?
+**Source:** Hackernews | **Difficulty:** Beginner
+
+If 2026 has taught us anything, it&#x27;s that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic&#x27;s recent fall from grace people are also re-learning that relying on a single vendo...
+
+[Original Post](https://news.ycombinator.com/item?id=51147014) | [Source: Hackernews](https://news.ycombinator.com/item?id=51147014)
+
+### Ask HN: What career will you switch to when AI replaces developers?
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+Last time I posted this, 11
+months ago: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=46796779
+
+[Original Post](https://news.ycombinator.com/item?id=51146328) | [Source: Hackernews](https://news.ycombinator.com/item?id=51146328)
+
+### River-1-Base: 2.66T-parameter open-weight model
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+<a href="https:&#x2F;&#x2F;x.com&#x2F;river_ai_inc&#x2F;status&#x2F;2138699338805301254" rel="nofollow">https:&#x2F;&#x2F;x.com&#x2F;river_ai_inc&#x2F;status&#x2F;2138699338805301254</a>
+
+[Original Post](https://river.ai/river-1-base) | [Source: Hackernews](https://river.ai/river-1-base)
+
+### Upload your agent logs to accelerate open-source LLM research
+**Source:** Hackernews | **Difficulty:** Advanced
+
+See also <a href="https:&#x2F;&#x2F;www.jonat.li&#x2F;writing&#x2F;share-your-traces" rel="nofollow">https:&#x2F;&#x2F;www.jonat.li&#x2F;writing&#x2F;share-your-traces</a>
+
+[Original Post](https://commontraces.org/) | [Source: Hackernews](https://commontraces.org/)
 
 
 ## Other
@@ -2587,13 +2633,6 @@ Project for learning V8 internals
 Penpot: The open-source design platform for Product teams that need scalable collaboration.
 
 [Original Repository](https://github.com/penpot/penpot) | [Source: Github](https://github.com/penpot/penpot)
-
-### Open Problems in History
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-The list is at <a href="https:&#x2F;&#x2F;historyproblems.com&#x2F;" rel="nofollow">https:&#x2F;&#x2F;historyproblems.com&#x2F;</a>
-
-[Original Post](https://historyproblems.com/about) | [Source: Hackernews](https://historyproblems.com/about)
 
 ### 5k menus from the New York Public Library’s Buttolph Collection (1880-1920)
 **Source:** Hackernews | **Difficulty:** Intermediate
@@ -2666,19 +2705,40 @@ It's a little generative art trinket. Just draw and watch. Hold shift while movi
 
 [Original Post](http://weavesilk.com) | [Source: Hackernews](http://weavesilk.com)
 
-### Dow dumped record amount of likely cancer-causing toxin into Mississippi River
+### Blood language: More sweat and tears than proper benchmarking
 **Source:** Hackernews | **Difficulty:** Intermediate
 
 
 
-[Original Post](https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/) | [Source: Hackernews](https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/)
+[Original Post](https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1) | [Source: Hackernews](https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1)
 
-### Keeping SSH keys off my laptop
+### The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader
 **Source:** Hackernews | **Difficulty:** Intermediate
 
 
 
-[Original Post](https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/) | [Source: Hackernews](https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/)
+[Original Post](https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/) | [Source: Hackernews](https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/)
+
+### Newer Claude seems more willing to implement user tracking
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+
+
+[Original Post](https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking) | [Source: Hackernews](https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking)
+
+### Chongqing on Cyberpunk 35mm
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+
+
+[Original Post](https://shellzine.net/chongqing-on-cyberpunk-35mm/) | [Source: Hackernews](https://shellzine.net/chongqing-on-cyberpunk-35mm/)
+
+### Welp, my thesis problem is probably solved now
+**Source:** Hackernews | **Difficulty:** Intermediate
+
+
+
+[Original Post](https://juliptic.github.io/posts/2026/12/welp/) | [Source: Hackernews](https://juliptic.github.io/posts/2026/12/welp/)
 
 ### The Last Shelf – A Project to Decentralize Anna's Archive
 **Source:** Hackernews | **Difficulty:** Intermediate
@@ -2687,12 +2747,12 @@ It's a little generative art trinket. Just draw and watch. Hold shift while movi
 
 [Original Post](https://thelastshelf.org/) | [Source: Hackernews](https://thelastshelf.org/)
 
-### 9,502 programming languages in one self-reproducing loop
+### The Bell: A Muon Detecting Christmas Ornament
 **Source:** Hackernews | **Difficulty:** Intermediate
 
 
 
-[Original Post](https://ghuntley.com/quine/) | [Source: Hackernews](https://ghuntley.com/quine/)
+[Original Post](https://github.com/idlehandsdev/the-bell) | [Source: Hackernews](https://github.com/idlehandsdev/the-bell)
 
 ### Opus disagreed with my decisions changed my project and lied about it
 **Source:** Hackernews | **Difficulty:** Intermediate
@@ -2708,22 +2768,8 @@ It's a little generative art trinket. Just draw and watch. Hold shift while movi
 
 [Original Post](https://www.jonat.li/writing/share-your-traces) | [Source: Hackernews](https://www.jonat.li/writing/share-your-traces)
 
-### GitHub Sponsors is still not paying thousands of dollars to open source devs
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://tadhglewis.dev/github-sponsors-not-paid/) | [Source: Hackernews](https://tadhglewis.dev/github-sponsors-not-paid/)
-
-### I’m leaving Canonical and planning to support open source software in Namibia
-**Source:** Hackernews | **Difficulty:** Intermediate
-
-
-
-[Original Post](https://vurt.org/articles/leaving-canonical/) | [Source: Hackernews](https://vurt.org/articles/leaving-canonical/)
-
 
 ---
 
-*Automatically generated on 2027-01-01 14:22 UTC*
+*Automatically generated on 2027-01-02 12:56 UTC*
 *Powered by [Open Source Radar](https://github.com/OnuegbuUdochukwu/open-source-radar)*
